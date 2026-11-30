@@ -16225,7 +16225,7 @@
     "pageCount": 220,
     "spineColor": "#374151",
     "countryOfOrigin": "United Kingdom",
-    "coverImage": null,
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1506564681i/36316186.jpg",
     "openLibraryKey": "/works/OL21618763W"
   },
   {
@@ -21316,7 +21316,9 @@
       "Literary Fiction"
     ],
     "synopsis": "Finalist for the 1951 National Book Award for Fiction.",
-    "countryOfOrigin": "United States"
+    "countryOfOrigin": "United States",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1699347912i/132058314.jpg",
+    "pageCount": 314
   },
   {
     "id": "the-morning-watch",
@@ -21513,7 +21515,9 @@
       "Literary Fiction"
     ],
     "synopsis": "Finalist for the 1953 National Book Award for Fiction.",
-    "countryOfOrigin": "United States"
+    "countryOfOrigin": "United States",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1414287476i/17310160.jpg",
+    "pageCount": 330
   },
   {
     "id": "jefferson-selleck",
@@ -21763,7 +21767,8 @@
       "Literary Fiction"
     ],
     "synopsis": "Finalist for the 1955 National Book Award for Fiction.",
-    "countryOfOrigin": "United States"
+    "countryOfOrigin": "United States",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1697685837i/32727662.jpg"
   },
   {
     "id": "sweet-thursday",
@@ -23484,7 +23489,8 @@
     "countryOfOrigin": "United States",
     "isbn13": "9781480449848",
     "pageCount": 237,
-    "openLibraryKey": "/works/OL5716307W"
+    "openLibraryKey": "/works/OL5716307W",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9a/9f/f6/9a9ff615-c965-5297-7aa7-0f66d20e06dc/1058478973.jpg/600x600bb.jpg"
   },
   {
     "id": "fat-city",
@@ -31434,7 +31440,8 @@
       "Speculative"
     ],
     "synopsis": "Nominated for the 1959 Hugo Award for Best Novel.",
-    "countryOfOrigin": "United States"
+    "countryOfOrigin": "United States",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1183389668i/1410692.jpg"
   },
   {
     "id": "who",
@@ -31483,7 +31490,8 @@
       "Speculative"
     ],
     "synopsis": "Nominated for the 1959 Hugo Award for Best Novel.",
-    "countryOfOrigin": "United States"
+    "countryOfOrigin": "United States",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1343866194i/1038590.jpg"
   },
   {
     "id": "dorsai",
@@ -31533,7 +31541,9 @@
       "Speculative"
     ],
     "synopsis": "Nominated for the 1960 Hugo Award for Best Novel.",
-    "countryOfOrigin": "United States"
+    "countryOfOrigin": "United States",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1380896049i/8604027.jpg",
+    "pageCount": 132
   },
   {
     "id": "the-sirens-of-titan",
@@ -31673,7 +31683,8 @@
       "Speculative"
     ],
     "synopsis": "Nominated for the 1962 Hugo Award for Best Novel.",
-    "countryOfOrigin": "United States"
+    "countryOfOrigin": "United States",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1696322957i/136847427.jpg"
   },
   {
     "id": "second-ending",
@@ -36100,7 +36111,9 @@
     "synopsis": "Nominated for the 1965 Nebula Award for Best Novel.",
     "countryOfOrigin": "United States",
     "isbn13": "9780441215904",
-    "openLibraryKey": "/works/OL5510927W"
+    "openLibraryKey": "/works/OL5510927W",
+    "coverImage": "https://covers.openlibrary.org/b/id/14955568-L.jpg?default=false",
+    "pageCount": 194
   },
   {
     "id": "the-genocides",
@@ -36472,7 +36485,8 @@
     "countryOfOrigin": "United States",
     "isbn13": "9780671814496",
     "pageCount": 231,
-    "openLibraryKey": "/works/OL8260391W"
+    "openLibraryKey": "/works/OL8260391W",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Publication/c6/da/2e/mzi.emrofbxi.jpg/600x600bb.jpg"
   },
   {
     "id": "the-iron-dream",
@@ -36952,7 +36966,8 @@
       "Speculative"
     ],
     "synopsis": "Nominated for the 1979 Nebula Award for Best Novel.",
-    "countryOfOrigin": "United States"
+    "countryOfOrigin": "United States",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Publication20/v4/13/64/c3/1364c371-94e0-d797-e461-d42db1e92cd5/9780575108059.jpg/600x600bb.jpg"
   },
   {
     "id": "mockingbird",
@@ -40513,7 +40528,9 @@
       "Fiction"
     ],
     "synopsis": "Performers at a winter seaside resort confront life's disappointments.",
-    "openLibraryKey": "/works/OL2941292W"
+    "openLibraryKey": "/works/OL2941292W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1695190597i/1704733.jpg",
+    "pageCount": 168
   },
   {
     "id": "nights-at-the-circus",
@@ -41005,7 +41022,8 @@
       "Fiction"
     ],
     "synopsis": "The Considine family's fortunes develop across generations in Mellick.",
-    "openLibraryKey": "/works/OL1667052W"
+    "openLibraryKey": "/works/OL1667052W",
+    "coverImage": "https://covers.openlibrary.org/b/id/9784782-L.jpg?default=false"
   },
   {
     "id": "miss-mole",
@@ -41046,7 +41064,8 @@
       "Fiction"
     ],
     "synopsis": "Clare grows up amid family disapproval and searches for happiness.",
-    "openLibraryKey": "/works/OL1162812W"
+    "openLibraryKey": "/works/OL1162812W",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/0/07/Portrait_of_Clare_%28novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "adam-s-breed",
@@ -41148,7 +41167,9 @@
     ],
     "synopsis": "An illustrated personal and political history of the modern Arab world.",
     "openLibraryKey": "/works/OL37584926W",
-    "translator": "Emma Ramadan"
+    "translator": "Emma Ramadan",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1698928313i/123844661.jpg",
+    "pageCount": 416
   },
   {
     "id": "traces-of-enayat",
@@ -41163,7 +41184,8 @@
     ],
     "synopsis": "Mersal retraces the life of Egyptian writer Enayat al-Zayyat.",
     "openLibraryKey": "/works/OL37620382W",
-    "translator": "Robin Moger"
+    "translator": "Robin Moger",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6a/ba/01/6aba015d-e2a7-9ba8-67c6-f4d0a61d59ae/9781945492891.jpg/600x600bb.jpg"
   },
   {
     "id": "fassbinder-thousands-of-mirrors",
@@ -41204,7 +41226,8 @@
       "Biography"
     ],
     "synopsis": "Chaudhuri reflects on his relationship with North Indian classical music.",
-    "openLibraryKey": "/works/OL25316192W"
+    "openLibraryKey": "/works/OL25316192W",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/4a/86/89/4a8689ee-1a5d-0dd5-7820-4977db18d9b6/1040041285.jpg/600x600bb.jpg"
   },
   {
     "id": "a-ghost-in-the-throat",
@@ -41232,7 +41255,8 @@
       "Biography"
     ],
     "synopsis": "A biography of war correspondent Marie Colvin.",
-    "openLibraryKey": "/works/OL19761939W"
+    "openLibraryKey": "/works/OL19761939W",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/0e/1d/4e/0e1d4e8f-cfc2-2e53-0869-4973ea749f45/9781473545380.jpg/600x600bb.jpg"
   },
   {
     "id": "ma-am-darling-99-glimpses-of-princess-margaret",
@@ -41274,7 +41298,8 @@
       "Biography"
     ],
     "synopsis": "The life and art of Edward Burne-Jones and his place in Victorian society.",
-    "openLibraryKey": "/works/OL16345800W"
+    "openLibraryKey": "/works/OL16345800W",
+    "coverImage": "https://covers.openlibrary.org/b/id/14544163-L.jpg?default=false"
   },
   {
     "id": "god-s-architect-pugin-and-the-building-of-romantic-britain",
@@ -41889,7 +41914,9 @@
     ],
     "synopsis": "Celebrated work of fiction awarded the James Tait Black Memorial Prize for 1964.",
     "spineColor": "#1e3a5f",
-    "openLibraryKey": "/works/OL6532628W"
+    "openLibraryKey": "/works/OL6532628W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1391660108i/15776600.jpg",
+    "pageCount": 316
   },
   {
     "id": "such",
@@ -41920,7 +41947,9 @@
     ],
     "synopsis": "Celebrated work of fiction awarded the James Tait Black Memorial Prize for 1969.",
     "spineColor": "#1e3a5f",
-    "openLibraryKey": "/works/OL11311740W"
+    "openLibraryKey": "/works/OL11311740W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1415755909i/4276812.jpg",
+    "pageCount": 200
   },
   {
     "id": "the-bird-of-paradise",
@@ -42032,7 +42061,9 @@
     "synopsis": "Celebrated work of fiction awarded the James Tait Black Memorial Prize for 2025.",
     "spineColor": "#831843",
     "translator": "Michele Hutchison",
-    "openLibraryKey": "/works/OL37565803W"
+    "openLibraryKey": "/works/OL37565803W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1707279519i/179849973.jpg",
+    "pageCount": 336
   },
   {
     "id": "on-the-greenwich-line",
@@ -42131,7 +42162,8 @@
     ],
     "synopsis": "Distinguished biographical work on The Earl of Airlie|Earls of Airlie awarded the James Tait Black Prize for Biography for 1925.",
     "spineColor": "#3c2f2f",
-    "openLibraryKey": "/works/OL7586543W"
+    "openLibraryKey": "/works/OL7586543W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1694898201i/134993609.jpg"
   },
   {
     "id": "the-portrait-of-zelide",
@@ -42242,7 +42274,8 @@
     ],
     "synopsis": "Distinguished biographical work on Mary Kingsley awarded the James Tait Black Prize for Biography for 1933.",
     "spineColor": "#3c2f2f",
-    "openLibraryKey": "/works/OL8722636W"
+    "openLibraryKey": "/works/OL8722636W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1697517428i/134727575.jpg"
   },
   {
     "id": "the-book-of-talbot",
@@ -42352,7 +42385,8 @@
       "History"
     ],
     "synopsis": "Distinguished biographical work on Henry Ponsonby awarded the James Tait Black Prize for Biography for 1943.",
-    "spineColor": "#3c2f2f"
+    "spineColor": "#3c2f2f",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1697482604i/10584078.jpg"
   },
   {
     "id": "fourscore-years",
@@ -42400,7 +42434,8 @@
     ],
     "synopsis": "Distinguished biographical work on Philip Wilson Steer awarded the James Tait Black Prize for Biography for 1946.",
     "spineColor": "#3c2f2f",
-    "openLibraryKey": "/works/OL1223773W"
+    "openLibraryKey": "/works/OL1223773W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1696021854i/157037309.jpg"
   },
   {
     "id": "a-life-of-wellington-the-duke",
@@ -42431,7 +42466,9 @@
     ],
     "synopsis": "Distinguished biographical work on Alexander Neckam and John Ray awarded the James Tait Black Prize for Biography for 1948.",
     "spineColor": "#3c2f2f",
-    "openLibraryKey": "/works/OL1231764W"
+    "openLibraryKey": "/works/OL1231764W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1348520093i/10584097.jpg",
+    "pageCount": 394
   },
   {
     "id": "the-great-dr-burney",
@@ -42510,7 +42547,9 @@
     ],
     "synopsis": "Distinguished biographical work awarded the James Tait Black Prize for Biography for 1954.",
     "spineColor": "#3c2f2f",
-    "openLibraryKey": "/works/OL36996827W"
+    "openLibraryKey": "/works/OL36996827W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1340490915i/15719274.jpg",
+    "pageCount": 700
   },
   {
     "id": "warren-hastings",
@@ -42701,7 +42740,9 @@
       "History"
     ],
     "synopsis": "Distinguished biographical work on William Wordsworth awarded the James Tait Black Prize for Biography for 1966.",
-    "spineColor": "#3c2f2f"
+    "spineColor": "#3c2f2f",
+    "coverImage": "https://covers.openlibrary.org/b/id/7015617-L.jpg?default=false",
+    "openLibraryKey": "/works/OL6151714W"
   },
   {
     "id": "the-life-of-william-harvey",
@@ -43165,7 +43206,9 @@
     ],
     "synopsis": "Distinguished biographical work on Pearl Buck awarded the James Tait Black Prize for Biography for 2011.",
     "spineColor": "#1c3d5a",
-    "openLibraryKey": "/works/OL31209588W"
+    "openLibraryKey": "/works/OL31209588W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1348820071i/7936421.jpg",
+    "pageCount": 340
   },
   {
     "id": "the-last-sane-man-michael-cardew-modern-pots-colonialism-and-the-counterculture",
@@ -43179,7 +43222,9 @@
       "History"
     ],
     "synopsis": "Distinguished biographical work on Michael Cardew awarded the James Tait Black Prize for Biography for 2013.",
-    "spineColor": "#1c3d5a"
+    "spineColor": "#1c3d5a",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1347343427i/1695687.jpg",
+    "pageCount": 472
   },
   {
     "id": "the-valley-a-hundred-years-in-the-life-of-a-family",
@@ -43242,7 +43287,8 @@
     ],
     "synopsis": "Distinguished biographical work on Marie Colvin awarded the James Tait Black Prize for Biography for 2019.",
     "spineColor": "#1c3d5a",
-    "openLibraryKey": "/works/OL19761939W"
+    "openLibraryKey": "/works/OL19761939W",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/0e/1d/4e/0e1d4e8f-cfc2-2e53-0869-4973ea749f45/9781473545380.jpg/600x600bb.jpg"
   },
   {
     "id": "the-photographer-at-sixteen",
@@ -43319,7 +43365,8 @@
     ],
     "synopsis": "Finalist for the 2014 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/ce/6b/39/ce6b3911-451f-991b-c1e1-9a40d5c7d498/9780385349994.jpg/600x600bb.jpg"
   },
   {
     "id": "florence-gordon",
@@ -43381,7 +43428,8 @@
     ],
     "synopsis": "Finalist for the 2015 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1437827518i/22929586.jpg"
   },
   {
     "id": "the-book-of-aron",
@@ -43523,7 +43571,8 @@
     ],
     "synopsis": "Finalist for the 2018 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1523399254i/39798207.jpg"
   },
   {
     "id": "heads-of-the-colored-people",
@@ -43569,7 +43618,11 @@
     ],
     "synopsis": "Finalist for the 2019 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://covers.openlibrary.org/b/id/8775232-L.jpg?default=false",
+    "isbn13": "9780525521693",
+    "openLibraryKey": "/works/OL20119853W",
+    "pageCount": 336
   },
   {
     "id": "territory-of-light",
@@ -43583,7 +43636,8 @@
     ],
     "synopsis": "Finalist for the 2019 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/5f/7d/3f/5f7d3f52-ff4e-e491-49ad-189b7dca68e2/9780374718664.jpg/600x600bb.jpg"
   },
   {
     "id": "luster",
@@ -43645,7 +43699,8 @@
     ],
     "synopsis": "Finalist for the 2020 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/5/5d/La_vita_bugiarda_degli_adulti_%28Elena_Ferrante%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "deacon-king-kong",
@@ -43691,7 +43746,11 @@
     ],
     "synopsis": "Finalist for the 2021 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://covers.openlibrary.org/b/id/11131304-L.jpg?default=false",
+    "isbn13": "9781250807168",
+    "openLibraryKey": "/works/OL24507046W",
+    "pageCount": 232
   },
   {
     "id": "bolla",
@@ -43705,7 +43764,8 @@
     ],
     "synopsis": "Finalist for the 2021 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1556461605i/45321864.jpg"
   },
   {
     "id": "scary-monsters",
@@ -43767,7 +43827,8 @@
     ],
     "synopsis": "Finalist for the 2022 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1628279933i/58470813.jpg"
   },
   {
     "id": "the-heaven-and-earth-grocery-store",
@@ -43797,7 +43858,9 @@
     ],
     "synopsis": "Finalist for the 2023 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1664754128i/62039185.jpg",
+    "pageCount": 240
   },
   {
     "id": "birnam-wood",
@@ -43859,7 +43922,9 @@
     ],
     "synopsis": "Finalist for the 2024 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1687105269i/176443831.jpg",
+    "pageCount": 304
   },
   {
     "id": "the-mighty-red",
@@ -43969,7 +44034,9 @@
     ],
     "synopsis": "Finalist for the 2026 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1747104735i/231363119.jpg",
+    "pageCount": 368
   },
   {
     "id": "eating-ashes",
@@ -43983,7 +44050,9 @@
     ],
     "synopsis": "Finalist for the 2026 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1750714772i/233411517.jpg",
+    "pageCount": 240
   },
   {
     "id": "luna-phoenix-queen",
@@ -44013,7 +44082,11 @@
     ],
     "synopsis": "Finalist for the 2026 Kirkus Prize for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#1e3a8a"
+    "spineColor": "#1e3a8a",
+    "coverImage": "https://covers.openlibrary.org/b/id/15286053-L.jpg?default=false",
+    "isbn13": "9780349727684",
+    "openLibraryKey": "/works/OL45345738W",
+    "pageCount": 352
   },
   {
     "id": "how-german-is-it",
@@ -44912,7 +44985,11 @@
     ],
     "synopsis": "Finalist for the 1995 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://covers.openlibrary.org/b/id/291090-L.jpg?default=false",
+    "isbn13": "9780449909799",
+    "openLibraryKey": "/works/OL51483W",
+    "pageCount": 345
   },
   {
     "id": "stones-from-the-river",
@@ -45063,7 +45140,11 @@
     ],
     "synopsis": "Finalist for the 1998 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://covers.openlibrary.org/b/id/401925-L.jpg?default=false",
+    "isbn13": "9780140277609",
+    "openLibraryKey": "/works/OL3357422W",
+    "pageCount": 427
   },
   {
     "id": "because-they-wanted-to",
@@ -45129,7 +45210,9 @@
     ],
     "synopsis": "Finalist for the 2000 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1347406095i/54574.jpg",
+    "pageCount": 304
   },
   {
     "id": "siam-or-the-woman-who-shot-a-man",
@@ -45382,7 +45465,11 @@
     ],
     "synopsis": "Finalist for the 2004 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://covers.openlibrary.org/b/id/845111-L.jpg?default=false",
+    "isbn13": "9781582431284",
+    "openLibraryKey": "/works/OL2630530W",
+    "pageCount": 228
   },
   {
     "id": "drinking-coffee-elsewhere",
@@ -45482,7 +45569,11 @@
     ],
     "synopsis": "Finalist for the 2005 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://covers.openlibrary.org/b/id/226485-L.jpg?default=false",
+    "isbn13": "9781400030620",
+    "openLibraryKey": "/works/OL1898320W",
+    "pageCount": 287
   },
   {
     "id": "a-sudden-country",
@@ -46007,7 +46098,9 @@
     ],
     "synopsis": "Finalist for the 2013 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1340657418i/13591792.jpg",
+    "pageCount": 340
   },
   {
     "id": "watergate",
@@ -46090,7 +46183,9 @@
     ],
     "synopsis": "Finalist for the 2014 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1379393103i/16129276.jpg",
+    "pageCount": 234
   },
   {
     "id": "preparation-for-the-next-life",
@@ -46122,7 +46217,11 @@
     ],
     "synopsis": "Finalist for the 2015 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://covers.openlibrary.org/b/id/8184610-L.jpg?default=false",
+    "isbn13": "9781555976804",
+    "openLibraryKey": "/works/OL17875820W",
+    "pageCount": 570
   },
   {
     "id": "prayers-for-the-stolen",
@@ -46256,7 +46355,9 @@
     ],
     "synopsis": "Finalist for the 2017 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1447384662i/22929602.jpg",
+    "pageCount": 195
   },
   {
     "id": "your-heart-is-a-muscle-the-size-of-a-fist",
@@ -46271,7 +46372,11 @@
     ],
     "synopsis": "Finalist for the 2017 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://covers.openlibrary.org/b/id/10887536-L.jpg?default=false",
+    "isbn13": "9780316386531",
+    "openLibraryKey": "/works/OL24360414W",
+    "pageCount": 312
   },
   {
     "id": "the-dark-dark",
@@ -46337,7 +46442,9 @@
     ],
     "synopsis": "Finalist for the 2019 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1513884197i/37648357.jpg",
+    "pageCount": 280
   },
   {
     "id": "love-war-stories",
@@ -46352,7 +46459,9 @@
     ],
     "synopsis": "Finalist for the 2019 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1514952223i/37716187.jpg",
+    "pageCount": 176
   },
   {
     "id": "dont-skip-out-on-me",
@@ -46367,7 +46476,9 @@
     ],
     "synopsis": "Finalist for the 2019 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1513471840i/35068765.jpg",
+    "pageCount": 309
   },
   {
     "id": "sea-monsters",
@@ -46416,7 +46527,9 @@
     ],
     "synopsis": "Finalist for the 2020 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1555438801i/41578266.jpg",
+    "pageCount": 272
   },
   {
     "id": "we-cast-a-shadow",
@@ -46482,7 +46595,11 @@
     ],
     "synopsis": "Finalist for the 2021 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://covers.openlibrary.org/b/id/10299498-L.jpg?default=false",
+    "isbn13": "9781982139490",
+    "openLibraryKey": "/works/OL20926023W",
+    "pageCount": 336
   },
   {
     "id": "scattered-lights",
@@ -46582,7 +46699,11 @@
     ],
     "synopsis": "Finalist for the 2022 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://covers.openlibrary.org/b/id/11150348-L.jpg?default=false",
+    "isbn13": "9780593318416",
+    "openLibraryKey": "/works/OL24520489W",
+    "pageCount": 224
   },
   {
     "id": "the-book-of-goose",
@@ -46631,7 +46752,9 @@
     ],
     "synopsis": "Finalist for the 2023 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1648062911i/60679371.jpg",
+    "pageCount": 272
   },
   {
     "id": "fruiting-bodies-stories",
@@ -46731,7 +46854,9 @@
     ],
     "synopsis": "Finalist for the 2025 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1707408098i/201102398.jpg",
+    "pageCount": 277
   },
   {
     "id": "behind-you-is-the-sea",
@@ -46746,7 +46871,9 @@
     ],
     "synopsis": "Finalist for the 2025 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1696868498i/134221617.jpg",
+    "pageCount": 256
   },
   {
     "id": "small-scale-sinners",
@@ -46778,7 +46905,9 @@
     ],
     "synopsis": "Finalist for the 2026 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1743044130i/223362310.jpg",
+    "pageCount": 176
   },
   {
     "id": "the-sisters",
@@ -46793,7 +46922,9 @@
     ],
     "synopsis": "Finalist for the 2026 PEN/Faulkner Award for Fiction.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0369a1"
+    "spineColor": "#0369a1",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1728484010i/217387701.jpg",
+    "pageCount": 656
   },
   {
     "id": "parthian-shot",
@@ -47471,7 +47602,9 @@
     ],
     "synopsis": "Finalist for the 2006 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0f766e"
+    "spineColor": "#0f766e",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328863791i/1275035.jpg",
+    "pageCount": 168
   },
   {
     "id": "waterloo",
@@ -47690,7 +47823,11 @@
     ],
     "synopsis": "Finalist for the 2009 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0f766e"
+    "spineColor": "#0f766e",
+    "coverImage": "https://covers.openlibrary.org/b/id/2412126-L.jpg?default=false",
+    "isbn13": "9781846271779",
+    "openLibraryKey": "/works/OL9334423W",
+    "pageCount": 208
   },
   {
     "id": "personal-days",
@@ -47943,7 +48080,8 @@
     ],
     "synopsis": "Finalist for the 2013 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0f766e"
+    "spineColor": "#0f766e",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1346714589i/15768648.jpg"
   },
   {
     "id": "the-residue-years",
@@ -47992,7 +48130,9 @@
     ],
     "synopsis": "Winner for the 2015 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0f766e"
+    "spineColor": "#0f766e",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1636952076i/18384546.jpg",
+    "pageCount": 224
   },
   {
     "id": "for-today-i-am-a-boy",
@@ -48007,7 +48147,11 @@
     ],
     "synopsis": "Finalist for the 2015 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0f766e"
+    "spineColor": "#0f766e",
+    "coverImage": "https://covers.openlibrary.org/b/id/7853654-L.jpg?default=false",
+    "isbn13": "9781742758169",
+    "openLibraryKey": "/works/OL17576343W",
+    "pageCount": 256
   },
   {
     "id": "black-river",
@@ -48090,7 +48234,9 @@
     ],
     "synopsis": "Finalist for the 2017 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0f766e"
+    "spineColor": "#0f766e",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1469407149i/28186245.jpg",
+    "pageCount": 240
   },
   {
     "id": "chemistry",
@@ -48157,7 +48303,8 @@
     "synopsis": "Winner for the 2020 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
     "spineColor": "#0f766e",
-    "openLibraryKey": "/works/OL21203060W"
+    "openLibraryKey": "/works/OL21203060W",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/a/a0/A_Prayer_for_Travelers_Book.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "stay-and-fight",
@@ -48342,7 +48489,8 @@
     ],
     "synopsis": "Finalist for the 2023 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0f766e"
+    "spineColor": "#0f766e",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1642989867i/58532214.jpg"
   },
   {
     "id": "which-side-are-you-on",
@@ -48408,7 +48556,9 @@
     ],
     "synopsis": "Finalist for the 2024 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0f766e"
+    "spineColor": "#0f766e",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1675089933i/78306658.jpg",
+    "pageCount": 500
   },
   {
     "id": "early-sobrieties",
@@ -48424,7 +48574,9 @@
     "synopsis": "Winner for the 2025 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
     "spineColor": "#0f766e",
-    "openLibraryKey": "/works/OL37827639W"
+    "openLibraryKey": "/works/OL37827639W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1697847897i/195830847.jpg",
+    "pageCount": 272
   },
   {
     "id": "dead-in-long-beach-california",
@@ -48456,7 +48608,9 @@
     ],
     "synopsis": "Finalist for the 2025 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0f766e"
+    "spineColor": "#0f766e",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1713976345i/212092487.jpg",
+    "pageCount": 269
   },
   {
     "id": "the-road-to-the-salt-sea",
@@ -48471,7 +48625,9 @@
     ],
     "synopsis": "Finalist for the 2025 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0f766e"
+    "spineColor": "#0f766e",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1702306282i/57504849.jpg",
+    "pageCount": 300
   },
   {
     "id": "the-correspondent",
@@ -48520,7 +48676,9 @@
     ],
     "synopsis": "Finalist for the 2026 PEN/Hemingway Award for Debut Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#0f766e"
+    "spineColor": "#0f766e",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1721676545i/212994452.jpg",
+    "pageCount": 256
   },
   {
     "id": "beat-not-the-bones",
@@ -48644,7 +48802,8 @@
     ],
     "synopsis": "Finalist for the 1957 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/e/ec/The_Man_Who_Didn%27t_Fly.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "night-fell-on-georgia",
@@ -48660,7 +48819,8 @@
     ],
     "synopsis": "Finalist for the 1957 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://archive.org/services/img/night-fell-on-georgia-charles-louise-samuels"
   },
   {
     "id": "room-to-swing",
@@ -48712,7 +48872,8 @@
     ],
     "synopsis": "Finalist for the 1958 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1638046601i/26183110.jpg"
   },
   {
     "id": "the-bushman-who-came-back",
@@ -48944,7 +49105,8 @@
     ],
     "synopsis": "Finalist for the 1962 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1401918051i/17733769.jpg"
   },
   {
     "id": "the-green-stone",
@@ -49104,7 +49266,9 @@
     ],
     "synopsis": "Finalist for the 1963 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1489503833i/34593190.jpg",
+    "pageCount": 182
   },
   {
     "id": "the-light-of-day",
@@ -49408,7 +49572,11 @@
     ],
     "synopsis": "Finalist for the 1967 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/319041-L.jpg?default=false",
+    "isbn13": "9780671789671",
+    "openLibraryKey": "/works/OL463344W",
+    "pageCount": 277
   },
   {
     "id": "killer-dolphin",
@@ -49622,7 +49790,8 @@
     ],
     "synopsis": "Finalist for the 1969 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://archive.org/services/img/godspeednight00doro"
   },
   {
     "id": "a-glass-sided-ants-nest",
@@ -49638,7 +49807,8 @@
     ],
     "synopsis": "Finalist for the 1969 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1180313313i/1024794.jpg"
   },
   {
     "id": "the-valentine-estate",
@@ -49744,7 +49914,9 @@
     ],
     "synopsis": "Finalist for the 1970 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1540713119i/42508170.jpg",
+    "pageCount": 208
   },
   {
     "id": "blind-man-with-a-pistol",
@@ -49760,7 +49932,11 @@
     ],
     "synopsis": "Finalist for the 1970 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/254533-L.jpg?default=false",
+    "isbn13": "9780394759982",
+    "openLibraryKey": "/works/OL5154712W",
+    "pageCount": 240
   },
   {
     "id": "when-in-greece",
@@ -49776,7 +49952,9 @@
     ],
     "synopsis": "Finalist for the 1970 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1506444683i/36308651.jpg",
+    "pageCount": 353
   },
   {
     "id": "the-laughing-policeman",
@@ -49972,7 +50150,9 @@
     ],
     "synopsis": "Finalist for the 1972 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1189896851i/1892852.jpg",
+    "pageCount": 216
   },
   {
     "id": "the-lingala-code",
@@ -50616,7 +50796,9 @@
     ],
     "synopsis": "Finalist for the 1980 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1591385476i/53847314.jpg",
+    "pageCount": 185
   },
   {
     "id": "make-death-love-me",
@@ -51173,7 +51355,11 @@
     ],
     "synopsis": "Finalist for the 1986 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/195735-L.jpg?default=false",
+    "isbn13": "9780333377086",
+    "openLibraryKey": "/works/OL456191W",
+    "pageCount": 255
   },
   {
     "id": "an-unkindness-of-ravens",
@@ -51189,7 +51375,11 @@
     ],
     "synopsis": "Finalist for the 1986 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/11708421-L.jpg?default=false",
+    "isbn13": "9780099450702",
+    "openLibraryKey": "/works/OL12116W",
+    "pageCount": 272
   },
   {
     "id": "the-tree-of-hands",
@@ -51205,7 +51395,11 @@
     ],
     "synopsis": "Finalist for the 1986 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/4192527-L.jpg?default=false",
+    "isbn13": "9781409068990",
+    "openLibraryKey": "/works/OL12181W",
+    "pageCount": 270
   },
   {
     "id": "a-dark-adapted-eye",
@@ -51240,7 +51434,11 @@
     ],
     "synopsis": "Finalist for the 1987 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/4672935-L.jpg?default=false",
+    "isbn13": "9780553265033",
+    "openLibraryKey": "/works/OL891519W",
+    "pageCount": 240
   },
   {
     "id": "come-morning",
@@ -51418,7 +51616,11 @@
     ],
     "synopsis": "Finalist for the 1989 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/6521979-L.jpg?default=false",
+    "isbn13": "9780445407862",
+    "openLibraryKey": "/works/OL15143870W",
+    "pageCount": 220
   },
   {
     "id": "sacrificial-ground",
@@ -51866,7 +52068,11 @@
     ],
     "synopsis": "Finalist for the 1994 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/10444987-L.jpg?default=false",
+    "isbn13": "9780593157473",
+    "openLibraryKey": "/works/OL21334336W",
+    "pageCount": 336
   },
   {
     "id": "smillas-sense-of-snow",
@@ -52026,7 +52232,11 @@
     ],
     "synopsis": "Finalist for the 1996 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/10917795-L.jpg?default=false",
+    "isbn13": "9781439117323",
+    "openLibraryKey": "/works/OL24384036W",
+    "pageCount": 352
   },
   {
     "id": "the-roaring-boy",
@@ -52042,7 +52252,9 @@
     ],
     "synopsis": "Finalist for the 1996 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328757418i/1176511.jpg",
+    "pageCount": 270
   },
   {
     "id": "the-shadow-man",
@@ -52256,7 +52468,11 @@
     ],
     "synopsis": "Finalist for the 1998 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/10799394-L.jpg?default=false",
+    "isbn13": "9781306622653",
+    "openLibraryKey": "/works/OL118793W",
+    "pageCount": 340
   },
   {
     "id": "mr-whites-confession",
@@ -52380,7 +52596,11 @@
     ],
     "synopsis": "Finalist for the 2000 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/402385-L.jpg?default=false",
+    "isbn13": "9781101111857",
+    "openLibraryKey": "/works/OL14864784W",
+    "pageCount": 448
   },
   {
     "id": "l-a-requiem",
@@ -52522,7 +52742,8 @@
     ],
     "synopsis": "Finalist for the 2001 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/e/ed/A_dangerous_road_book_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "silent-joe",
@@ -52862,7 +53083,8 @@
     ],
     "synopsis": "Finalist for the 2005 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1388265925i/626066.jpg"
   },
   {
     "id": "out-of-the-deep-i-cry",
@@ -53058,7 +53280,11 @@
     ],
     "synopsis": "Finalist for the 2007 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/211484-L.jpg?default=false",
+    "isbn13": "9780345471000",
+    "openLibraryKey": "/works/OL15092951W",
+    "pageCount": 368
   },
   {
     "id": "liberation-movements",
@@ -53614,7 +53840,11 @@
     ],
     "synopsis": "Finalist for the 2013 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/7379853-L.jpg?default=false",
+    "isbn13": "9780399159039",
+    "openLibraryKey": "/works/OL16490055W",
+    "pageCount": 323
   },
   {
     "id": "sunset",
@@ -53648,7 +53878,11 @@
     ],
     "synopsis": "Finalist for the 2013 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/7400652-L.jpg?default=false",
+    "isbn13": "9780399158377",
+    "openLibraryKey": "/works/OL16361363W",
+    "pageCount": 408
   },
   {
     "id": "the-lost-ones",
@@ -53880,7 +54114,9 @@
     ],
     "synopsis": "Finalist for the 2015 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1548251974i/18594594.jpg",
+    "pageCount": 416
   },
   {
     "id": "let-me-die-in-his-footsteps",
@@ -53914,7 +54150,11 @@
     ],
     "synopsis": "Finalist for the 2016 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/10415842-L.jpg?default=false",
+    "isbn13": "9781471266829",
+    "openLibraryKey": "/works/OL19996220W",
+    "pageCount": 386
   },
   {
     "id": "the-lady-from-zagreb",
@@ -54416,7 +54656,11 @@
     ],
     "synopsis": "Finalist for the 2021 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://covers.openlibrary.org/b/id/10201431-L.jpg?default=false",
+    "isbn13": "9782702449417",
+    "openLibraryKey": "/works/OL20878311W",
+    "pageCount": 449
   },
   {
     "id": "these-women",
@@ -54720,7 +54964,8 @@
     ],
     "synopsis": "Finalist for the 2024 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1684815425i/63063919.jpg"
   },
   {
     "id": "bright-young-women",
@@ -54754,7 +54999,9 @@
     ],
     "synopsis": "Finalist for the 2024 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1684814173i/61425815.jpg",
+    "pageCount": 373
   },
   {
     "id": "the-river-we-remember",
@@ -54806,7 +55053,9 @@
     ],
     "synopsis": "Winner for the 2025 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1710467980i/201751226.jpg",
+    "pageCount": 424
   },
   {
     "id": "rough-trade",
@@ -54822,7 +55071,9 @@
     ],
     "synopsis": "Finalist for the 2025 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1696896697i/127282247.jpg",
+    "pageCount": 384
   },
   {
     "id": "things-dont-break-on-their-own",
@@ -54838,7 +55089,9 @@
     ],
     "synopsis": "Finalist for the 2025 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1709139425i/203019749.jpg",
+    "pageCount": 259
   },
   {
     "id": "my-favorite-scar",
@@ -54854,7 +55107,9 @@
     ],
     "synopsis": "Finalist for the 2025 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1680672662i/125078589.jpg",
+    "pageCount": 300
   },
   {
     "id": "the-god-of-the-woods",
@@ -54924,7 +55179,9 @@
     ],
     "synopsis": "Finalist for the 2026 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1724690370i/213870090.jpg",
+    "pageCount": 336
   },
   {
     "id": "the-dream-hotel",
@@ -54976,7 +55233,9 @@
     ],
     "synopsis": "Finalist for the 2026 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1724831513i/217182481.jpg",
+    "pageCount": 320
   },
   {
     "id": "the-inheritance",
@@ -54992,7 +55251,9 @@
     ],
     "synopsis": "Finalist for the 2026 Edgar Allan Poe Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#334155"
+    "spineColor": "#334155",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1713757327i/211953338.jpg",
+    "pageCount": 352
   },
   {
     "id": "presumed-guilty",
@@ -55569,7 +55830,11 @@
     ],
     "synopsis": "Finalist for the 1983 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/6615745-L.jpg?default=false",
+    "isbn13": "9780330280297",
+    "openLibraryKey": "/works/OL2709491W",
+    "pageCount": 228
   },
   {
     "id": "the-dragon-waiting",
@@ -55686,7 +55951,11 @@
     ],
     "synopsis": "Finalist for the 1985 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/3369965-L.jpg?default=false",
+    "isbn13": "9780441028924",
+    "openLibraryKey": "/works/OL60137W",
+    "pageCount": 320
   },
   {
     "id": "the-ceremonies",
@@ -55871,7 +56140,11 @@
     ],
     "synopsis": "Finalist for the 1987 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/6954038-L.jpg?default=false",
+    "isbn13": "9780747200017",
+    "openLibraryKey": "/works/OL2089645W",
+    "pageCount": 192
   },
   {
     "id": "the-tricksters",
@@ -56056,7 +56329,11 @@
     ],
     "synopsis": "Finalist for the 1989 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/284548-L.jpg?default=false",
+    "isbn13": "9780929480008",
+    "openLibraryKey": "/works/OL88110W",
+    "pageCount": 328
   },
   {
     "id": "the-silence-of-the-lambs",
@@ -56122,7 +56399,11 @@
     ],
     "synopsis": "Finalist for the 1990 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/968761-L.jpg?default=false",
+    "isbn13": "9782207254417",
+    "openLibraryKey": "/works/OL1963277W",
+    "pageCount": 800
   },
   {
     "id": "a-child-across-the-sky",
@@ -56613,7 +56894,9 @@
     ],
     "synopsis": "Finalist for the 1996 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1344267710i/129678.jpg",
+    "pageCount": 542
   },
   {
     "id": "requiem",
@@ -56781,7 +57064,8 @@
     ],
     "synopsis": "Finalist for the 1998 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1327896341i/7194.jpg"
   },
   {
     "id": "dry-water",
@@ -56813,7 +57097,9 @@
     ],
     "synopsis": "Finalist for the 1998 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1311999021i/828775.jpg",
+    "pageCount": 286
   },
   {
     "id": "trader",
@@ -57083,7 +57369,11 @@
     ],
     "synopsis": "Finalist for the 2002 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/811897-L.jpg?default=false",
+    "isbn13": "9781568582115",
+    "openLibraryKey": "/works/OL17987W",
+    "pageCount": 340
   },
   {
     "id": "from-the-dust-returned",
@@ -57132,7 +57422,11 @@
     ],
     "synopsis": "Finalist for the 2002 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/523789-L.jpg?default=false",
+    "isbn13": "9780575072916",
+    "openLibraryKey": "/works/OL461367W",
+    "pageCount": 304
   },
   {
     "id": "the-facts-of-life",
@@ -57419,7 +57713,11 @@
     ],
     "synopsis": "Finalist for the 2006 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/212267-L.jpg?default=false",
+    "isbn13": "9780345493613",
+    "openLibraryKey": "/works/OL8718821W",
+    "pageCount": 480
   },
   {
     "id": "soldier-of-sidon",
@@ -57553,7 +57851,11 @@
     ],
     "synopsis": "Finalist for the 2008 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/2732327-L.jpg?default=false",
+    "isbn13": "9780979505409",
+    "openLibraryKey": "/works/OL1841599W",
+    "pageCount": 207
   },
   {
     "id": "territory",
@@ -57653,7 +57955,9 @@
     ],
     "synopsis": "Finalist for the 2010 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1435904963i/5863651.jpg",
+    "pageCount": 401
   },
   {
     "id": "in-great-waters",
@@ -57668,7 +57972,11 @@
     ],
     "synopsis": "Finalist for the 2010 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/6926185-L.jpg?default=false",
+    "isbn13": "9781446477083",
+    "openLibraryKey": "/works/OL14961749W",
+    "pageCount": 401
   },
   {
     "id": "the-red-tree",
@@ -57854,7 +58162,9 @@
     ],
     "synopsis": "Finalist for the 2013 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1353094385i/16153346.jpg",
+    "pageCount": 382
   },
   {
     "id": "dust-devil-on-a-quiet-street",
@@ -57869,7 +58179,9 @@
     ],
     "synopsis": "Finalist for the 2014 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1371917667i/17990632.jpg",
+    "pageCount": 318
   },
   {
     "id": "a-natural-history-of-dragons-a-memoir-by-lady-trent",
@@ -58071,7 +58383,11 @@
     ],
     "synopsis": "Finalist for the 2017 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/7433971-L.jpg?default=false",
+    "isbn13": "9781509883356",
+    "openLibraryKey": "/works/OL17356061W",
+    "pageCount": 384
   },
   {
     "id": "roadsouls",
@@ -58375,7 +58691,10 @@
     ],
     "synopsis": "Finalist for the 2023 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/12738606-L.jpg?default=false",
+    "isbn13": "9798885781268",
+    "openLibraryKey": "/works/OL25957781W"
   },
   {
     "id": "the-reformatory",
@@ -58424,7 +58743,9 @@
     ],
     "synopsis": "Finalist for the 2024 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1684816712i/62049709.jpg",
+    "pageCount": 304
   },
   {
     "id": "starling-house",
@@ -58473,7 +58794,10 @@
     ],
     "synopsis": "Finalist for the 2025 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781640096622-L.jpg?default=false",
+    "isbn13": "9781640096622",
+    "openLibraryKey": "/works/OL45589291W"
   },
   {
     "id": "the-bright-sword",
@@ -58505,7 +58829,9 @@
     ],
     "synopsis": "Finalist for the 2025 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1697566335i/198821102.jpg",
+    "pageCount": 336
   },
   {
     "id": "once-was-willem",
@@ -58521,7 +58847,9 @@
     "synopsis": "Winner for the 2026 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
     "spineColor": "#581c87",
-    "openLibraryKey": "/works/OL42413744W"
+    "openLibraryKey": "/works/OL42413744W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1720791479i/212987930.jpg",
+    "pageCount": 310
   },
   {
     "id": "audition-for-the-fox",
@@ -58536,7 +58864,11 @@
     ],
     "synopsis": "Finalist for the 2026 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://covers.openlibrary.org/b/id/15270898-L.jpg?default=false",
+    "isbn13": "9781616964443",
+    "openLibraryKey": "/works/OL44549055W",
+    "pageCount": 192
   },
   {
     "id": "the-secret-market-of-the-dead",
@@ -58551,7 +58883,9 @@
     ],
     "synopsis": "Finalist for the 2026 World Fantasy Award for Best Novel.",
     "countryOfOrigin": "United States",
-    "spineColor": "#581c87"
+    "spineColor": "#581c87",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1738609495i/220161306.jpg",
+    "pageCount": 323
   },
   {
     "id": "the-everlasting",
@@ -58721,7 +59055,8 @@
     "synopsis": "Winner for the 1965 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
     "spineColor": "#9a3412",
-    "openLibraryKey": "/works/OL16065437W"
+    "openLibraryKey": "/works/OL16065437W",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/d/d3/Slow_Natives_book_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "trap",
@@ -58737,7 +59072,8 @@
     "synopsis": "Winner for the 1966 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
     "spineColor": "#9a3412",
-    "openLibraryKey": "/works/OL11312011W"
+    "openLibraryKey": "/works/OL11312011W",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/6/6e/Trap_%28novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "bring-larks-and-heroes",
@@ -59226,7 +59562,9 @@
     ],
     "synopsis": "Finalist for the 1990 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1468834927i/2322251.jpg",
+    "pageCount": 254
   },
   {
     "id": "avenue-of-eternal-peace",
@@ -59292,7 +59630,8 @@
     ],
     "synopsis": "Finalist for the 1990 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1468835486i/22104093.jpg"
   },
   {
     "id": "the-great-world",
@@ -59426,7 +59765,8 @@
     ],
     "synopsis": "Finalist for the 1992 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/e/e4/DoubleWolf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "our-sunshine",
@@ -59543,7 +59883,9 @@
     ],
     "synopsis": "Finalist for the 1993 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1435404093i/3363165.jpg",
+    "pageCount": 306
   },
   {
     "id": "the-last-magician",
@@ -59609,7 +59951,8 @@
     ],
     "synopsis": "Finalist for the 1994 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/7/74/Water_Man_%28novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-hand-that-signed-the-paper",
@@ -59625,7 +59968,8 @@
     "synopsis": "Winner for the 1995 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
     "spineColor": "#9a3412",
-    "openLibraryKey": "/works/OL43220324W"
+    "openLibraryKey": "/works/OL43220324W",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/4/40/The_Hand_that_Signed_the_Paper_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "a-mortality-tale",
@@ -59776,7 +60120,9 @@
     ],
     "synopsis": "Finalist for the 1996 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1468834721i/4885180.jpg",
+    "pageCount": 291
   },
   {
     "id": "the-white-garden",
@@ -59808,7 +60154,8 @@
     ],
     "synopsis": "Finalist for the 1997 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/5/55/Before_i_wake_john_scott_book_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "night-letters",
@@ -60061,7 +60408,9 @@
     ],
     "synopsis": "Finalist for the 1999 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1408782072i/757817.jpg",
+    "pageCount": 333
   },
   {
     "id": "the-golden-dress",
@@ -60603,7 +60952,8 @@
     ],
     "synopsis": "Finalist for the 2005 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/5/5b/The_Submerged_Cathedral_%28novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "backwaters",
@@ -60618,7 +60968,9 @@
     ],
     "synopsis": "Finalist for the 2005 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1496712131i/35348124.jpg",
+    "pageCount": 190
   },
   {
     "id": "the-broken-book",
@@ -60633,7 +60985,11 @@
     ],
     "synopsis": "Finalist for the 2005 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://covers.openlibrary.org/b/id/4267681-L.jpg?default=false",
+    "isbn13": "9781741146646",
+    "openLibraryKey": "/works/OL3567427W",
+    "pageCount": 310
   },
   {
     "id": "a-private-man",
@@ -60648,7 +61004,8 @@
     ],
     "synopsis": "Finalist for the 2005 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/5/51/APrivateMan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-philosophers-doll",
@@ -60697,7 +61054,9 @@
     ],
     "synopsis": "Finalist for the 2005 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1266493156i/7326818.jpg",
+    "pageCount": 245
   },
   {
     "id": "the-ballad-of-desmond-kale",
@@ -60729,7 +61088,8 @@
     ],
     "synopsis": "Finalist for the 2006 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/9/9a/The_Garden_Book.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-wing-of-night",
@@ -60744,7 +61104,8 @@
     ],
     "synopsis": "Finalist for the 2006 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Wing_of_Night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "knitting",
@@ -60776,7 +61137,8 @@
     ],
     "synopsis": "Finalist for the 2006 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328860335i/1576951.jpg"
   },
   {
     "id": "prochowniks-dream",
@@ -60842,7 +61204,11 @@
     ],
     "synopsis": "Finalist for the 2006 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://covers.openlibrary.org/b/id/1860476-L.jpg?default=false",
+    "isbn13": "9780307355706",
+    "openLibraryKey": "/works/OL5713515W",
+    "pageCount": 355
   },
   {
     "id": "dead-europe",
@@ -60959,7 +61325,9 @@
     ],
     "synopsis": "Finalist for the 2007 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1276325054i/2259094.jpg",
+    "pageCount": 304
   },
   {
     "id": "the-unexpected-elements-of-love",
@@ -61008,7 +61376,8 @@
     ],
     "synopsis": "Finalist for the 2008 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/5/52/Fern_Tattoo_book_cover.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "love-without-hope",
@@ -61108,7 +61477,8 @@
     ],
     "synopsis": "Finalist for the 2008 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1358743933i/15105396.jpg"
   },
   {
     "id": "secrets-of-the-sea",
@@ -61157,7 +61527,8 @@
     ],
     "synopsis": "Finalist for the 2009 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/a/aa/Ice_%28Nowra_novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-pages",
@@ -61274,7 +61645,9 @@
     ],
     "synopsis": "Finalist for the 2009 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1394275313i/21165406.jpg",
+    "pageCount": 311
   },
   {
     "id": "truth",
@@ -61306,7 +61679,8 @@
     ],
     "synopsis": "Finalist for the 2010 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/3/33/The_Bath_Fugues.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-book-of-emmett",
@@ -61356,7 +61730,9 @@
     "synopsis": "Winner for the 2010 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
     "spineColor": "#9a3412",
-    "openLibraryKey": "/works/OL25693868W"
+    "openLibraryKey": "/works/OL25693868W",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1388468355i/6951929.jpg",
+    "pageCount": 256
   },
   {
     "id": "boy-on-a-wire",
@@ -61388,7 +61764,9 @@
     ],
     "synopsis": "Finalist for the 2010 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1269002042i/7884084.jpg",
+    "pageCount": 427
   },
   {
     "id": "siddon-rock",
@@ -61471,7 +61849,8 @@
     ],
     "synopsis": "Finalist for the 2011 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/9/9e/When_Colts_Ran.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-good-daughter",
@@ -61486,7 +61865,8 @@
     ],
     "synopsis": "Finalist for the 2011 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/1/1a/The_Good_Daughter_%28novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-mary-smokes-boys",
@@ -61501,7 +61881,11 @@
     ],
     "synopsis": "Finalist for the 2011 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://covers.openlibrary.org/b/id/8184106-L.jpg?default=false",
+    "isbn13": "9780989360401",
+    "openLibraryKey": "/works/OL17875435W",
+    "pageCount": 223
   },
   {
     "id": "the-pipers-son",
@@ -61601,7 +61985,8 @@
     ],
     "synopsis": "Finalist for the 2012 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/7/79/Cold_Light_%28novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "foals-bread",
@@ -61633,7 +62018,11 @@
     ],
     "synopsis": "Finalist for the 2012 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://covers.openlibrary.org/b/id/9483029-L.jpg?default=false",
+    "isbn13": "9781476754871",
+    "openLibraryKey": "/works/OL19975876W",
+    "pageCount": 288
   },
   {
     "id": "spirit-of-progress",
@@ -61682,7 +62071,9 @@
     ],
     "synopsis": "Finalist for the 2012 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328733857i/12062096.jpg",
+    "pageCount": 292
   },
   {
     "id": "sarah-thornhill",
@@ -61799,7 +62190,8 @@
     ],
     "synopsis": "Finalist for the 2013 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/0/08/The_Mountain_%28novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "floundering",
@@ -61916,7 +62308,9 @@
     ],
     "synopsis": "Finalist for the 2013 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1340255437i/15715206.jpg",
+    "pageCount": 368
   },
   {
     "id": "all-the-birds-singing",
@@ -62016,7 +62410,11 @@
     ],
     "synopsis": "Finalist for the 2014 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://covers.openlibrary.org/b/id/14351564-L.jpg?default=false",
+    "isbn13": "9781459665354",
+    "openLibraryKey": "/works/OL20033511W",
+    "pageCount": 312
   },
   {
     "id": "the-railwaymans-wife",
@@ -62167,7 +62565,11 @@
     ],
     "synopsis": "Finalist for the 2015 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://covers.openlibrary.org/b/id/8180873-L.jpg?default=false",
+    "isbn13": "9781922148353",
+    "openLibraryKey": "/works/OL17873081W",
+    "pageCount": 327
   },
   {
     "id": "in-certain-circles",
@@ -62301,7 +62703,8 @@
     ],
     "synopsis": "Finalist for the 2016 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/9/9c/Hope_Farm_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "leap",
@@ -62316,7 +62719,9 @@
     ],
     "synopsis": "Finalist for the 2016 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1424844359i/25015111.jpg",
+    "pageCount": 336
   },
   {
     "id": "salt-creek",
@@ -62399,7 +62804,9 @@
     ],
     "synopsis": "Finalist for the 2016 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1450222727i/28219396.jpg",
+    "pageCount": 370
   },
   {
     "id": "extinctions",
@@ -62431,7 +62838,9 @@
     ],
     "synopsis": "Finalist for the 2017 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1462863876i/28592593.jpg",
+    "pageCount": 256
   },
   {
     "id": "an-isolated-incident",
@@ -62514,7 +62923,8 @@
     ],
     "synopsis": "Finalist for the 2017 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1454627896i/27750440.jpg"
   },
   {
     "id": "hold",
@@ -62529,7 +62939,9 @@
     ],
     "synopsis": "Finalist for the 2017 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1452731649i/27429416.jpg",
+    "pageCount": 304
   },
   {
     "id": "the-life-to-come",
@@ -62561,7 +62973,9 @@
     ],
     "synopsis": "Finalist for the 2018 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1485823938i/34078704.jpg",
+    "pageCount": 240
   },
   {
     "id": "border-districts",
@@ -62610,7 +63024,11 @@
     ],
     "synopsis": "Finalist for the 2018 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://covers.openlibrary.org/b/id/10874081-L.jpg?default=false",
+    "isbn13": "9781460752326",
+    "openLibraryKey": "/works/OL24349368W",
+    "pageCount": 402
   },
   {
     "id": "taboo",
@@ -62676,7 +63094,9 @@
     ],
     "synopsis": "Finalist for the 2018 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1489552983i/34599725.jpg",
+    "pageCount": 272
   },
   {
     "id": "from-the-wreck",
@@ -62708,7 +63128,9 @@
     ],
     "synopsis": "Finalist for the 2018 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1484607626i/33871173.jpg",
+    "pageCount": 340
   },
   {
     "id": "too-much-lip",
@@ -62740,7 +63162,8 @@
     ],
     "synopsis": "Finalist for the 2019 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/e/ec/TheDeathOfNoahGlass.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-lebs",
@@ -62755,7 +63178,8 @@
     ],
     "synopsis": "Finalist for the 2019 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/b/b4/The_Lebs.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "a-sand-archive",
@@ -62770,7 +63194,9 @@
     ],
     "synopsis": "Finalist for the 2019 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1524800375i/38495766.jpg",
+    "pageCount": 320
   },
   {
     "id": "a-stolen-season",
@@ -62785,7 +63211,9 @@
     ],
     "synopsis": "Finalist for the 2019 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1519290419i/38126007.jpg",
+    "pageCount": 352
   },
   {
     "id": "dyschronia",
@@ -62800,7 +63228,9 @@
     ],
     "synopsis": "Finalist for the 2019 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1514025914i/37658553.jpg",
+    "pageCount": 354
   },
   {
     "id": "flames",
@@ -62866,7 +63296,8 @@
     ],
     "synopsis": "Finalist for the 2019 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Lucky_Galah.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-yield",
@@ -62898,7 +63329,9 @@
     ],
     "synopsis": "Finalist for the 2020 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1543393899i/42971543.jpg",
+    "pageCount": 192
   },
   {
     "id": "the-returns",
@@ -62913,7 +63346,9 @@
     ],
     "synopsis": "Finalist for the 2020 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1561356290l/49438634._SX50_SY75_.jpg",
+    "pageCount": 336
   },
   {
     "id": "no-one",
@@ -62962,7 +63397,9 @@
     ],
     "synopsis": "Finalist for the 2020 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1544154674i/43165421.jpg",
+    "pageCount": 288
   },
   {
     "id": "act-of-grace",
@@ -62977,7 +63414,9 @@
     ],
     "synopsis": "Finalist for the 2020 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1556673311i/45420322.jpg",
+    "pageCount": 318
   },
   {
     "id": "a-season-on-earth",
@@ -62992,7 +63431,9 @@
     ],
     "synopsis": "Finalist for the 2020 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1540363658i/42427791.jpg",
+    "pageCount": 485
   },
   {
     "id": "the-weekend",
@@ -63024,7 +63465,8 @@
     ],
     "synopsis": "Winner for the 2021 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/0/0c/The_Labyrinth_%28Lohrey_novel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "amnesty",
@@ -63073,7 +63515,9 @@
     ],
     "synopsis": "Finalist for the 2021 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1583804140i/52245551.jpg",
+    "pageCount": 450
   },
   {
     "id": "luckys",
@@ -63088,7 +63532,9 @@
     ],
     "synopsis": "Finalist for the 2021 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1599202831i/53179931.jpg",
+    "pageCount": 368
   },
   {
     "id": "the-inland-sea",
@@ -63120,7 +63566,9 @@
     ],
     "synopsis": "Finalist for the 2021 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1596677618i/54829767.jpg",
+    "pageCount": 320
   },
   {
     "id": "infinite-splendours",
@@ -63135,7 +63583,9 @@
     ],
     "synopsis": "Finalist for the 2021 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1596432380i/54269635.jpg",
+    "pageCount": 433
   },
   {
     "id": "the-animals-in-that-country",
@@ -63167,7 +63617,8 @@
     ],
     "synopsis": "Finalist for the 2021 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/4/45/Stone_Sky_Gold_Mountain_book_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "song-of-the-crocodile",
@@ -63200,7 +63651,8 @@
     "synopsis": "Winner for the 2022 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
     "spineColor": "#9a3412",
-    "openLibraryKey": "/works/OL25920048W"
+    "openLibraryKey": "/works/OL25920048W",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/2/21/Bodies_of_Light_book_cover.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-other-half-of-you",
@@ -63215,7 +63667,9 @@
     ],
     "synopsis": "Finalist for the 2022 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1622027971i/58164741.jpg",
+    "pageCount": 352
   },
   {
     "id": "one-hundred-days",
@@ -63247,7 +63701,8 @@
     ],
     "synopsis": "Finalist for the 2022 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/d/d9/Grimmish.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "after-story",
@@ -63262,7 +63717,11 @@
     ],
     "synopsis": "Finalist for the 2022 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://covers.openlibrary.org/b/id/14791260-L.jpg?default=false",
+    "isbn13": "9780702265310",
+    "openLibraryKey": "/works/OL28422916W",
+    "pageCount": 307
   },
   {
     "id": "echolalia",
@@ -63277,7 +63736,9 @@
     ],
     "synopsis": "Finalist for the 2022 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1612006943i/56886010.jpg",
+    "pageCount": 320
   },
   {
     "id": "the-magpie-wing",
@@ -63292,7 +63753,9 @@
     ],
     "synopsis": "Finalist for the 2022 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1629632163i/58828194.jpg",
+    "pageCount": 240
   },
   {
     "id": "the-airways",
@@ -63307,7 +63770,9 @@
     ],
     "synopsis": "Finalist for the 2022 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1624620701i/57944084.jpg",
+    "pageCount": 384
   },
   {
     "id": "the-performance",
@@ -63322,7 +63787,9 @@
     ],
     "synopsis": "Finalist for the 2022 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1596429510i/54735157.jpg",
+    "pageCount": 230
   },
   {
     "id": "7",
@@ -63337,7 +63804,8 @@
     ],
     "synopsis": "Finalist for the 2022 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1630126159i/58872960.jpg"
   },
   {
     "id": "chai-time-at-cinnamon-gardens",
@@ -63369,7 +63837,9 @@
     ],
     "synopsis": "Finalist for the 2023 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1663111096i/62582099.jpg",
+    "pageCount": 362
   },
   {
     "id": "limberlost",
@@ -63435,7 +63905,9 @@
     ],
     "synopsis": "Finalist for the 2023 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1666875714i/61737665.jpg",
+    "pageCount": 464
   },
   {
     "id": "enclave",
@@ -63467,7 +63939,9 @@
     ],
     "synopsis": "Finalist for the 2023 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1649310806i/60752357.jpg",
+    "pageCount": 271
   },
   {
     "id": "forty-nights",
@@ -63499,7 +63973,9 @@
     ],
     "synopsis": "Finalist for the 2023 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1668864644i/63353590.jpg",
+    "pageCount": 322
   },
   {
     "id": "waypoints",
@@ -63514,7 +63990,9 @@
     ],
     "synopsis": "Finalist for the 2023 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1642990880i/59958101.jpg",
+    "pageCount": 192
   },
   {
     "id": "only-sound-remains",
@@ -63529,7 +64007,9 @@
     ],
     "synopsis": "Finalist for the 2024 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1688165215i/182098500.jpg",
+    "pageCount": 184
   },
   {
     "id": "wall",
@@ -63544,7 +64024,8 @@
     ],
     "synopsis": "Finalist for the 2024 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1671290586i/65067004.jpg"
   },
   {
     "id": "anam",
@@ -63559,7 +64040,8 @@
     ],
     "synopsis": "Finalist for the 2024 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/f/f8/Anam_book_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-bell-of-the-world",
@@ -63574,7 +64056,9 @@
     ],
     "synopsis": "Finalist for the 2024 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1673402160i/75719452.jpg",
+    "pageCount": 416
   },
   {
     "id": "hospital",
@@ -63589,7 +64073,8 @@
     ],
     "synopsis": "Finalist for the 2024 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/5/5b/Hospital_Rushdi_book_cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "strangers-at-the-port",
@@ -63604,7 +64089,9 @@
     ],
     "synopsis": "Finalist for the 2024 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1689946336i/125559514.jpg",
+    "pageCount": 215
   },
   {
     "id": "edenglassie",
@@ -63619,7 +64106,8 @@
     ],
     "synopsis": "Finalist for the 2024 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/a/a5/Edenglassie.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-sitter",
@@ -63634,7 +64122,9 @@
     ],
     "synopsis": "Finalist for the 2024 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1688608829i/184574744.jpg",
+    "pageCount": 180
   },
   {
     "id": "ghost-cities",
@@ -63666,7 +64156,9 @@
     ],
     "synopsis": "Finalist for the 2025 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1724350895i/217987341.jpg",
+    "pageCount": 262
   },
   {
     "id": "theory-and-practice",
@@ -63698,7 +64190,9 @@
     ],
     "synopsis": "Finalist for the 2025 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1710055895i/201478663.jpg",
+    "pageCount": 246
   },
   {
     "id": "compassion",
@@ -63713,7 +64207,8 @@
     ],
     "synopsis": "Finalist for the 2025 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1742428609i/225373770.jpg"
   },
   {
     "id": "highway-13",
@@ -63728,7 +64223,8 @@
     ],
     "synopsis": "Finalist for the 2025 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/7/72/Highway_13_%28story_collection%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-burrow",
@@ -63743,7 +64239,8 @@
     ],
     "synopsis": "Finalist for the 2025 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/4/48/The_Burrow_book_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "politica",
@@ -63775,7 +64272,9 @@
     ],
     "synopsis": "Finalist for the 2025 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1715040401i/212970072.jpg",
+    "pageCount": 320
   },
   {
     "id": "juice",
@@ -63808,7 +64307,8 @@
     "synopsis": "Winner for the 2026 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
     "spineColor": "#9a3412",
-    "openLibraryKey": "/works/OL46093423W"
+    "openLibraryKey": "/works/OL46093423W",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/b/b9/Fierceland_%28Omar_Musa_book%29_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "discipline",
@@ -63823,7 +64323,8 @@
     ],
     "synopsis": "Finalist for the 2026 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/5/5d/Discipline_%28novel%29_%28Book_Cover%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "first-name-second-name",
@@ -63838,7 +64339,11 @@
     ],
     "synopsis": "Finalist for the 2026 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://covers.openlibrary.org/b/id/15217975-L.jpg?default=false",
+    "isbn13": "9780702270215",
+    "openLibraryKey": "/works/OL45324878W",
+    "pageCount": 268
   },
   {
     "id": "my-heart-at-evening",
@@ -63853,7 +64358,9 @@
     ],
     "synopsis": "Finalist for the 2026 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1770856252i/247898089.jpg",
+    "pageCount": 209
   },
   {
     "id": "little-world",
@@ -63868,7 +64375,9 @@
     ],
     "synopsis": "Finalist for the 2026 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1737849860i/217043721.jpg",
+    "pageCount": 120
   },
   {
     "id": "you-must-remember-this",
@@ -63883,7 +64392,9 @@
     ],
     "synopsis": "Finalist for the 2026 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1727865460i/219860020.jpg",
+    "pageCount": 176
   },
   {
     "id": "salt-upon-the-water",
@@ -63898,7 +64409,8 @@
     ],
     "synopsis": "Finalist for the 2026 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1759242706i/239409295.jpg"
   },
   {
     "id": "tenderfoot",
@@ -63913,7 +64425,9 @@
     ],
     "synopsis": "Finalist for the 2026 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1743510929i/229618676.jpg",
+    "pageCount": 271
   },
   {
     "id": "elegy-southwest",
@@ -63928,7 +64442,9 @@
     ],
     "synopsis": "Finalist for the 2026 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1717696583i/214152231.jpg",
+    "pageCount": 288
   },
   {
     "id": "the-book-of-secrets",
@@ -64079,7 +64595,8 @@
     ],
     "synopsis": "Finalist for the 1995 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/9/95/The_Age_of_Longing_book_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-cure-for-death-by-lightning",
@@ -64111,7 +64628,11 @@
     ],
     "synopsis": "Finalist for the 1996 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/4656266-L.jpg?default=false",
+    "isbn13": "9780743237185",
+    "openLibraryKey": "/works/OL1831516W",
+    "pageCount": 566
   },
   {
     "id": "barneys-version",
@@ -64347,7 +64868,11 @@
     ],
     "synopsis": "Finalist for the 1999 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/322860-L.jpg?default=false",
+    "isbn13": "9780349110073",
+    "openLibraryKey": "/works/OL56118W",
+    "pageCount": 266
   },
   {
     "id": "anils-ghost",
@@ -64838,7 +65363,11 @@
     ],
     "synopsis": "Finalist for the 2005 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/417180-L.jpg?default=false",
+    "isbn13": "9780679313540",
+    "openLibraryKey": "/works/OL5737846W",
+    "pageCount": 272
   },
   {
     "id": "bloodletting-and-miraculous-cures",
@@ -64870,7 +65399,11 @@
     ],
     "synopsis": "Finalist for the 2006 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/944979-L.jpg?default=false",
+    "isbn13": "9781896951966",
+    "openLibraryKey": "/works/OL5780093W",
+    "pageCount": 224
   },
   {
     "id": "the-immaculate-conception",
@@ -64885,7 +65418,11 @@
     ],
     "synopsis": "Finalist for the 2006 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/1644359-L.jpg?default=false",
+    "isbn13": "9780887847363",
+    "openLibraryKey": "/works/OL8605115W",
+    "pageCount": 332
   },
   {
     "id": "home-schooling",
@@ -64985,7 +65522,9 @@
     ],
     "synopsis": "Finalist for the 2006 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1359613771i/944169.jpg",
+    "pageCount": 310
   },
   {
     "id": "the-friends-of-meager-fortune",
@@ -65119,7 +65658,11 @@
     ],
     "synopsis": "Finalist for the 2007 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/9618506-L.jpg?default=false",
+    "isbn13": "9781553652724",
+    "openLibraryKey": "/works/OL2184146W",
+    "pageCount": 291
   },
   {
     "id": "the-assassins-song",
@@ -65202,7 +65745,11 @@
     ],
     "synopsis": "Finalist for the 2007 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/495-L.jpg?default=false",
+    "isbn13": "9780312427665",
+    "openLibraryKey": "/works/OL1937380W",
+    "pageCount": 307
   },
   {
     "id": "the-book-of-negroes",
@@ -65285,7 +65832,11 @@
     ],
     "synopsis": "Finalist for the 2007 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/4611187-L.jpg?default=false",
+    "isbn13": "9780385662055",
+    "openLibraryKey": "/works/OL7032981W",
+    "pageCount": 416
   },
   {
     "id": "the-architects-are-here",
@@ -65317,7 +65868,11 @@
     ],
     "synopsis": "Finalist for the 2007 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/12450452-L.jpg?default=false",
+    "isbn13": "9780002006897",
+    "openLibraryKey": "/works/OL5109687W",
+    "pageCount": 241
   },
   {
     "id": "through-black-spruce",
@@ -65400,7 +65955,11 @@
     ],
     "synopsis": "Finalist for the 2008 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/2640543-L.jpg?default=false",
+    "isbn13": "9780805086706",
+    "openLibraryKey": "/works/OL5961645W",
+    "pageCount": 207
   },
   {
     "id": "the-retreat",
@@ -65636,7 +66195,10 @@
     ],
     "synopsis": "Finalist for the 2009 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/8293432-L.jpg?default=false",
+    "isbn13": "9781409076858",
+    "openLibraryKey": "/works/OL6035823W"
   },
   {
     "id": "the-winter-vault",
@@ -65685,7 +66247,11 @@
     ],
     "synopsis": "Finalist for the 2009 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/9601465-L.jpg?default=false",
+    "isbn13": "9781897141250",
+    "openLibraryKey": "/works/OL15281075W",
+    "pageCount": 195
   },
   {
     "id": "the-heart-specialist",
@@ -65700,7 +66266,11 @@
     ],
     "synopsis": "Finalist for the 2009 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/9908506-L.jpg?default=false",
+    "isbn13": "9781569479452",
+    "openLibraryKey": "/works/OL888913W",
+    "pageCount": 325
   },
   {
     "id": "the-color-of-lightning",
@@ -66157,7 +66727,11 @@
     ],
     "synopsis": "Finalist for the 2011 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/10801797-L.jpg?default=false",
+    "isbn13": "9781553658085",
+    "openLibraryKey": "/works/OL24295485W",
+    "pageCount": 227
   },
   {
     "id": "monoceros",
@@ -66274,7 +66848,8 @@
     ],
     "synopsis": "Finalist for the 2012 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/7/7b/Whirl_Away_book_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "y",
@@ -66408,7 +66983,11 @@
     ],
     "synopsis": "Finalist for the 2012 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/10181696-L.jpg?default=false",
+    "isbn13": "9781846271137",
+    "openLibraryKey": "/works/OL20864675W",
+    "pageCount": 278
   },
   {
     "id": "hellgoing",
@@ -66525,7 +67104,11 @@
     ],
     "synopsis": "Finalist for the 2013 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/10753760-L.jpg?default=false",
+    "isbn13": "9781443423700",
+    "openLibraryKey": "/works/OL24264099W",
+    "pageCount": 185
   },
   {
     "id": "emancipation-day",
@@ -66557,7 +67140,11 @@
     ],
     "synopsis": "Finalist for the 2013 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/12944737-L.jpg?default=false",
+    "isbn13": "9781770891036",
+    "openLibraryKey": "/works/OL23140505W",
+    "pageCount": 614
   },
   {
     "id": "the-son-of-a-certain-woman",
@@ -66742,7 +67329,11 @@
     ],
     "synopsis": "Finalist for the 2014 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/8338469-L.jpg?default=false",
+    "isbn13": "9780143188674",
+    "openLibraryKey": "/works/OL18173849W",
+    "pageCount": 338
   },
   {
     "id": "watch-how-we-walk",
@@ -66825,7 +67416,11 @@
     ],
     "synopsis": "Finalist for the 2015 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/10392221-L.jpg?default=false",
+    "isbn13": "9782764623039",
+    "openLibraryKey": "/works/OL16531184W",
+    "pageCount": 313
   },
   {
     "id": "daydreams-of-angels",
@@ -66840,7 +67435,10 @@
     ],
     "synopsis": "Finalist for the 2015 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/10834492-L.jpg?default=false",
+    "isbn13": "9780857054029",
+    "openLibraryKey": "/works/OL24316689W"
   },
   {
     "id": "if-i-fall-if-i-die",
@@ -66957,7 +67555,8 @@
     ],
     "synopsis": "Finalist for the 2015 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1450017426i/23282081.jpg"
   },
   {
     "id": "13-ways-of-looking-at-a-fat-girl",
@@ -66972,7 +67571,11 @@
     ],
     "synopsis": "Finalist for the 2016 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/9467591-L.jpg?default=false",
+    "isbn13": "9780606385701",
+    "openLibraryKey": "/works/OL19663753W",
+    "pageCount": 228
   },
   {
     "id": "yiddish-for-pirates",
@@ -67106,7 +67709,9 @@
     ],
     "synopsis": "Finalist for the 2016 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1455765062i/28399147.jpg",
+    "pageCount": 312
   },
   {
     "id": "willem-de-koonings-paintbrush",
@@ -67121,7 +67726,9 @@
     ],
     "synopsis": "Finalist for the 2016 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1458494057i/25818227.jpg",
+    "pageCount": 272
   },
   {
     "id": "by-gaslight",
@@ -67256,7 +67863,8 @@
     ],
     "synopsis": "Finalist for the 2017 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/9/9d/We%27ll_All_Be_Burnt_in_Our_Beds_Some_Night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "boundary",
@@ -67288,7 +67896,9 @@
     ],
     "synopsis": "Finalist for the 2017 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1505744882i/34944222.jpg",
+    "pageCount": 188
   },
   {
     "id": "next-year-for-sure",
@@ -67354,7 +67964,9 @@
     ],
     "synopsis": "Finalist for the 2018 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1526321445i/40120669.jpg",
+    "pageCount": 608
   },
   {
     "id": "motherhood",
@@ -67403,7 +68015,9 @@
     ],
     "synopsis": "Finalist for the 2018 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1518968959i/38612291.jpg",
+    "pageCount": 248
   },
   {
     "id": "beirut-hellfire-society",
@@ -67537,7 +68151,9 @@
     ],
     "synopsis": "Finalist for the 2019 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1552178471i/40402363.jpg",
+    "pageCount": 224
   },
   {
     "id": "small-game-hunting-at-the-local-coward-gun-club",
@@ -67552,7 +68168,11 @@
     ],
     "synopsis": "Finalist for the 2019 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/12418253-L.jpg?default=false",
+    "isbn13": "9781487001711",
+    "openLibraryKey": "/works/OL21331823W",
+    "pageCount": 440
   },
   {
     "id": "the-innocents",
@@ -67652,7 +68272,11 @@
     ],
     "synopsis": "Finalist for the 2019 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/10285912-L.jpg?default=false",
+    "isbn13": "9781473555952",
+    "openLibraryKey": "/works/OL20743125W",
+    "pageCount": 224
   },
   {
     "id": "late-breaking",
@@ -67667,7 +68291,11 @@
     ],
     "synopsis": "Finalist for the 2019 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/9199460-L.jpg?default=false",
+    "isbn13": "9781771962476",
+    "openLibraryKey": "/works/OL20557440W",
+    "pageCount": 288
   },
   {
     "id": "frying-plantain",
@@ -67682,7 +68310,11 @@
     ],
     "synopsis": "Finalist for the 2019 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/10618375-L.jpg?default=false",
+    "isbn13": "9780349701530",
+    "openLibraryKey": "/works/OL21346250W",
+    "pageCount": 272
   },
   {
     "id": "ridgerunner",
@@ -67714,7 +68346,8 @@
     ],
     "synopsis": "Finalist for the 2020 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/9/9b/Here_the_Dark.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-glass-hotel",
@@ -67865,7 +68498,8 @@
     ],
     "synopsis": "Finalist for the 2020 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/7/75/Indians_on_Vacation.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "consent",
@@ -67931,7 +68565,9 @@
     ],
     "synopsis": "Finalist for the 2021 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1617714368i/56642489.jpg",
+    "pageCount": 304
   },
   {
     "id": "the-son-of-the-house",
@@ -67997,7 +68633,9 @@
     ],
     "synopsis": "Finalist for the 2021 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1614884609i/55644674.jpg",
+    "pageCount": 286
   },
   {
     "id": "swimming-back-to-trout-river",
@@ -68029,7 +68667,9 @@
     ],
     "synopsis": "Finalist for the 2021 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1617080949i/57286652.jpg",
+    "pageCount": 279
   },
   {
     "id": "the-octopus-has-three-hearts",
@@ -68044,7 +68684,9 @@
     ],
     "synopsis": "Finalist for the 2021 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1614091853i/55433339.jpg",
+    "pageCount": 272
   },
   {
     "id": "the-strangers",
@@ -68110,7 +68752,9 @@
     ],
     "synopsis": "Finalist for the 2022 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1646428820i/58387003.jpg",
+    "pageCount": 216
   },
   {
     "id": "we-measure-the-earth-with-our-bodies",
@@ -68227,7 +68871,9 @@
     ],
     "synopsis": "Finalist for the 2022 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1640045084i/59230846.jpg",
+    "pageCount": 220
   },
   {
     "id": "lucien-and-olivia",
@@ -68242,7 +68888,8 @@
     ],
     "synopsis": "Finalist for the 2022 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1645054542i/60432378.jpg"
   },
   {
     "id": "hotline",
@@ -68274,7 +68921,9 @@
     ],
     "synopsis": "Finalist for the 2022 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1629820018i/58778129.jpg",
+    "pageCount": 248
   },
   {
     "id": "mouth-to-mouth",
@@ -68306,7 +68955,11 @@
     ],
     "synopsis": "Finalist for the 2023 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/13249110-L.jpg?default=false",
+    "isbn13": "9781668005514",
+    "openLibraryKey": "/works/OL28419503W",
+    "pageCount": 1
   },
   {
     "id": "all-the-colour-in-the-world",
@@ -68321,7 +68974,9 @@
     ],
     "synopsis": "Finalist for the 2023 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1664247349i/61421831.jpg",
+    "pageCount": 208
   },
   {
     "id": "away-from-the-dead",
@@ -68336,7 +68991,9 @@
     ],
     "synopsis": "Finalist for the 2023 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1683050945i/143357254.jpg",
+    "pageCount": 224
   },
   {
     "id": "the-clarion",
@@ -68351,7 +69008,9 @@
     ],
     "synopsis": "Finalist for the 2023 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1682986482i/139015809.jpg",
+    "pageCount": 208
   },
   {
     "id": "we-meant-well",
@@ -68383,7 +69042,9 @@
     ],
     "synopsis": "Finalist for the 2023 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1676420589i/119198026.jpg",
+    "pageCount": 242
   },
   {
     "id": "the-rooftop-garden",
@@ -68398,7 +69059,9 @@
     ],
     "synopsis": "Finalist for the 2023 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1663707930i/61359241.jpg",
+    "pageCount": 208
   },
   {
     "id": "we-have-never-lived-on-earth",
@@ -68413,7 +69076,9 @@
     ],
     "synopsis": "Finalist for the 2023 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1654483824i/60143670.jpg",
+    "pageCount": 184
   },
   {
     "id": "girlfriend-on-mars",
@@ -68445,7 +69110,9 @@
     ],
     "synopsis": "Finalist for the 2024 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1693956223i/186872487.jpg",
+    "pageCount": 307
   },
   {
     "id": "prairie-edge",
@@ -68460,7 +69127,9 @@
     ],
     "synopsis": "Finalist for the 2024 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1693096510i/195668137.jpg",
+    "pageCount": 224
   },
   {
     "id": "peacocks-of-instagram",
@@ -68475,7 +69144,9 @@
     ],
     "synopsis": "Finalist for the 2024 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1702689258i/184570656.jpg",
+    "pageCount": 256
   },
   {
     "id": "a-way-to-be-happy",
@@ -68490,7 +69161,9 @@
     ],
     "synopsis": "Finalist for the 2024 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1718700087i/205482042.jpg",
+    "pageCount": 240
   },
   {
     "id": "death-by-a-thousand-cuts",
@@ -68505,7 +69178,9 @@
     ],
     "synopsis": "Finalist for the 2024 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1699596570i/195668300.jpg",
+    "pageCount": 216
   },
   {
     "id": "bad-land",
@@ -68520,7 +69195,9 @@
     ],
     "synopsis": "Finalist for the 2024 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1718700074i/205481809.jpg",
+    "pageCount": 248
   },
   {
     "id": "this-strange-eventful-history",
@@ -68569,7 +69246,9 @@
     ],
     "synopsis": "Finalist for the 2024 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1721837974i/216805563.jpg",
+    "pageCount": 297
   },
   {
     "id": "real-ones",
@@ -68584,7 +69263,9 @@
     ],
     "synopsis": "Finalist for the 2024 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1718975645i/212164591.jpg",
+    "pageCount": 310
   },
   {
     "id": "pick-a-colour",
@@ -68599,7 +69280,9 @@
     ],
     "synopsis": "Winner for the 2025 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1744168506i/223316211.jpg",
+    "pageCount": 188
   },
   {
     "id": "we-love-you-bunny",
@@ -68631,7 +69314,9 @@
     ],
     "synopsis": "Finalist for the 2025 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1745968275i/232390781.jpg",
+    "pageCount": 336
   },
   {
     "id": "the-paris-express",
@@ -68663,7 +69348,9 @@
     ],
     "synopsis": "Finalist for the 2025 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1735914673i/216247502.jpg",
+    "pageCount": 384
   },
   {
     "id": "other-worlds",
@@ -68695,7 +69382,9 @@
     ],
     "synopsis": "Finalist for the 2025 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1716998597i/211765579.jpg",
+    "pageCount": 296
   },
   {
     "id": "we-the-kindling",
@@ -68710,7 +69399,9 @@
     ],
     "synopsis": "Finalist for the 2025 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1719761997i/202468416.jpg",
+    "pageCount": 256
   },
   {
     "id": "sugaring-off",
@@ -68725,7 +69416,8 @@
     ],
     "synopsis": "Finalist for the 2025 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/d/df/Sugaring_Off_%28Britt_book%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "still",
@@ -68740,7 +69432,9 @@
     ],
     "synopsis": "Finalist for the 2025 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1747376801i/228253647.jpg",
+    "pageCount": 184
   },
   {
     "id": "the-sideways-life-of-denny-voss",
@@ -68755,7 +69449,8 @@
     ],
     "synopsis": "Finalist for the 2025 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/c/c5/The_sideways_life_of_denny_voss.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "wild-life",
@@ -68787,7 +69482,9 @@
     ],
     "synopsis": "Finalist for the 2025 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1731538283i/216740437.jpg",
+    "pageCount": 258
   },
   {
     "id": "youve-changed",
@@ -68802,7 +69499,8 @@
     ],
     "synopsis": "Finalist for the 2025 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/d/d6/You%27ve_Changed_%28book%29_%28Book_Cover%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "your-breath-in-charcoal",
@@ -68817,7 +69515,9 @@
     ],
     "synopsis": "Winner for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1784047529i/255421516.jpg",
+    "pageCount": 328
   },
   {
     "id": "wild-people-quiet",
@@ -68849,7 +69549,9 @@
     ],
     "synopsis": "Finalist for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1784765020i/255796546.jpg",
+    "pageCount": 368
   },
   {
     "id": "the-small-ones",
@@ -68864,7 +69566,9 @@
     ],
     "synopsis": "Finalist for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1779790514i/245111266.jpg",
+    "pageCount": 331
   },
   {
     "id": "good-people",
@@ -68879,7 +69583,10 @@
     ],
     "synopsis": "Finalist for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://covers.openlibrary.org/b/id/15203410-L.jpg?default=false",
+    "isbn13": "9798217287758",
+    "openLibraryKey": "/works/OL45064403W"
   },
   {
     "id": "the-winter-witch",
@@ -68894,7 +69601,9 @@
     ],
     "synopsis": "Finalist for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1754441800i/235992013.jpg",
+    "pageCount": 384
   },
   {
     "id": "dodge-city",
@@ -68909,7 +69618,9 @@
     ],
     "synopsis": "Finalist for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1777613319i/245901372.jpg",
+    "pageCount": 256
   },
   {
     "id": "the-golden-boy",
@@ -68924,7 +69635,9 @@
     ],
     "synopsis": "Finalist for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1764010945i/238142928.jpg",
+    "pageCount": 320
   },
   {
     "id": "the-unravelling-of-ou",
@@ -68939,7 +69652,9 @@
     ],
     "synopsis": "Finalist for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1762401887i/236914136.jpg",
+    "pageCount": 200
   },
   {
     "id": "the-novice-of-holloway-hall",
@@ -68954,7 +69669,9 @@
     ],
     "synopsis": "Finalist for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1762317852i/239195149.jpg",
+    "pageCount": 294
   },
   {
     "id": "daphnis-and-chloe",
@@ -68969,7 +69686,9 @@
     ],
     "synopsis": "Finalist for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1775170266i/248314871.jpg",
+    "pageCount": 198
   },
   {
     "id": "cleo-dang-would-rather-be-dead",
@@ -68984,7 +69703,9 @@
     ],
     "synopsis": "Finalist for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1749394048i/235992395.jpg",
+    "pageCount": 288
   },
   {
     "id": "riverwork",
@@ -68999,7 +69720,9 @@
     ],
     "synopsis": "Finalist for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1762293742i/238873762.jpg",
+    "pageCount": 240
   },
   {
     "id": "at-sea-in-a-sieve",
@@ -69014,7 +69737,9 @@
     ],
     "synopsis": "Finalist for the 2026 Scotiabank Giller Prize.",
     "countryOfOrigin": "Canada",
-    "spineColor": "#9f1239"
+    "spineColor": "#9f1239",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1769123103i/242986052.jpg",
+    "pageCount": 560
   },
   {
     "id": "enemy-force",
@@ -69084,7 +69809,8 @@
     "synopsis": "Awarded the Prix Goncourt in 1906.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Dingley, l'illustre écrivain"
+    "originalTitle": "Dingley, l'illustre écrivain",
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Dingley_-_pfrontispice.jpg/500px-Dingley_-_pfrontispice.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
     "id": "le-rouet-divoire-and-jean-des-brebis-ou-le-livre-de-la-misere",
@@ -69100,7 +69826,8 @@
     "synopsis": "Awarded the Prix Goncourt in 1907.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Le Rouet d'ivoire and Jean des Brebis ou le livre de la misère"
+    "originalTitle": "Le Rouet d'ivoire and Jean des Brebis ou le livre de la misère",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1699937674i/177704968.jpg"
   },
   {
     "id": "ecrit-sur-de-leau",
@@ -69188,7 +69915,8 @@
     "synopsis": "Awarded the Prix Goncourt in 1912.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Les Filles de la pluie"
+    "originalTitle": "Les Filles de la pluie",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1697773957i/163134102.jpg"
   },
   {
     "id": "le-peuple-de-la-mer",
@@ -69366,7 +70094,8 @@
     "synopsis": "Awarded the Prix Goncourt in 1922.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Le vitriol de la lune and Le martyre de l'obèse"
+    "originalTitle": "Le vitriol de la lune and Le martyre de l'obèse",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1444060289i/11840700.jpg"
   },
   {
     "id": "rabevel-ou-le-mal-des-ardents",
@@ -69382,7 +70111,9 @@
     "synopsis": "Awarded the Prix Goncourt in 1923.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Rabevel ou Le mal des ardents"
+    "originalTitle": "Rabevel ou Le mal des ardents",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1601133895i/25495370.jpg",
+    "pageCount": 752
   },
   {
     "id": "le-chevrefeuille-le-purgatoire-le-chapitre-xiii",
@@ -69398,7 +70129,8 @@
     "synopsis": "Awarded the Prix Goncourt in 1924.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Le Chèvrefeuille, le Purgatoire, le Chapitre XIII"
+    "originalTitle": "Le Chèvrefeuille, le Purgatoire, le Chapitre XIII",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1778815257i/252236964.jpg"
   },
   {
     "id": "raboliot",
@@ -69432,7 +70164,9 @@
     "synopsis": "Awarded the Prix Goncourt in 1926.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Le supplice de Phèdre"
+    "originalTitle": "Le supplice de Phèdre",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1775404325i/250676357.jpg",
+    "pageCount": 171
   },
   {
     "id": "jerome-or-the-latitude-of-love",
@@ -69484,7 +70218,9 @@
     "synopsis": "Awarded the Prix Goncourt in 1929.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "L'Ordre"
+    "originalTitle": "L'Ordre",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1446810955i/27504361.jpg",
+    "pageCount": 544
   },
   {
     "id": "the-soul-of-malaya-or-malaisie",
@@ -69500,7 +70236,8 @@
     "synopsis": "Awarded the Prix Goncourt in 1930.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Malaisie"
+    "originalTitle": "Malaisie",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1510560169i/36586408.jpg"
   },
   {
     "id": "desire",
@@ -69534,7 +70271,9 @@
     "synopsis": "Awarded the Prix Goncourt in 1932.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Les Loups"
+    "originalTitle": "Les Loups",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1395567678i/21531646.jpg",
+    "pageCount": 775
   },
   {
     "id": "mans-fate",
@@ -69658,7 +70397,9 @@
     "synopsis": "Awarded the Prix Goncourt in 1939.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Les enfants gâtés"
+    "originalTitle": "Les enfants gâtés",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1601138971i/18044964.jpg",
+    "pageCount": 239
   },
   {
     "id": "the-long-holiday",
@@ -69692,7 +70433,9 @@
     "synopsis": "Awarded the Prix Goncourt in 1941.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Vent de Mars"
+    "originalTitle": "Vent de Mars",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1677832820i/36620300.jpg",
+    "pageCount": 240
   },
   {
     "id": "pareil-a-des-enfants",
@@ -69726,7 +70469,8 @@
     "synopsis": "Awarded the Prix Goncourt in 1943.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Passage de l'Homme"
+    "originalTitle": "Passage de l'Homme",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1595453636i/54640835.jpg"
   },
   {
     "id": "a-fine-of-two-hundred-francs",
@@ -69778,7 +70522,9 @@
     "synopsis": "Awarded the Prix Goncourt in 1946.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Histoire d'un Fait divers"
+    "originalTitle": "Histoire d'un Fait divers",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1592726380i/36620316.jpg",
+    "pageCount": 223
   },
   {
     "id": "the-forests-of-the-night",
@@ -69902,7 +70648,9 @@
     "synopsis": "Awarded the Prix Goncourt in 1953.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Les Bêtes"
+    "originalTitle": "Les Bêtes",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1403019932i/22517579.jpg",
+    "pageCount": 210
   },
   {
     "id": "the-mandarins",
@@ -69990,7 +70738,9 @@
     "synopsis": "Awarded the Prix Goncourt in 1958.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Saint-Germain ou la négociation"
+    "originalTitle": "Saint-Germain ou la négociation",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1364773226i/2307584.jpg",
+    "pageCount": 186
   },
   {
     "id": "the-last-of-the-just",
@@ -70024,7 +70774,8 @@
     "synopsis": "Awarded the Prix Goncourt in 1960.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "Dieu est né en exil"
+    "originalTitle": "Dieu est né en exil",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/en/6/67/GodWasBornInExile.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": "the-mercy-of-god",
@@ -70742,7 +71493,8 @@
     "synopsis": "Awarded the Prix Goncourt in 2003.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "La maîtresse de Brecht"
+    "originalTitle": "La maîtresse de Brecht",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1328752955i/241113.jpg"
   },
   {
     "id": "the-house-of-scorta-us-2006-the-scortas-sun-uk-2007",
@@ -71082,6 +71834,8 @@
     "synopsis": "Awarded the Prix Goncourt in 2026.",
     "countryOfOrigin": "France",
     "originalLanguage": "French",
-    "originalTitle": "L'Inconnue du quai de Javel"
+    "originalTitle": "L'Inconnue du quai de Javel",
+    "coverImage": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1778091319i/251060600.jpg",
+    "pageCount": 528
   }
 ]
