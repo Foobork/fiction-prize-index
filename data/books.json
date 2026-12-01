@@ -59456,15 +59456,19 @@
     "title": "Home Is the Sailor",
     "authorId": "nancy-phelan",
     "authorName": "Nancy Phelan",
-    "publicationYear": 1986,
-    "publisher": "Angus & Robertson",
+    "publicationYear": 1987,
+    "publisher": "Hyland House",
     "genres": [
       "Australian Literature",
       "Literary Fiction"
     ],
-    "synopsis": "Finalist for the 1987 Miles Franklin Literary Award.",
+    "synopsis": "Two poignant novellas of old age set in the Blue Mountains of New South Wales—Home Is the Sailor and The Best of Intentions—exploring independence, memory, and well-meaning family intervention. Shortlisted for the 1987 Miles Franklin Literary Award.",
     "countryOfOrigin": "Australia",
-    "spineColor": "#9a3412"
+    "spineColor": "#9a3412",
+    "isbn13": "9780947062156",
+    "pageCount": 242,
+    "openLibraryKey": "/works/OL7923048W",
+    "coverImage": "https://www.morgansrarebooks.com/cdn/shop/products/20220313_162124.jpg?v=1649304669&width=800"
   },
   {
     "id": "captivity-captive",
