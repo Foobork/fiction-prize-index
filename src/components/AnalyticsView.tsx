@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useMemo } from 'react';
 import { getAnalytics } from '@/lib/data';
 import { BookWithNominations } from '@/types';
 import { BarChart3, Trophy, Sparkles, Building2, BookMarked, Layers, Award } from 'lucide-react';
@@ -9,8 +9,8 @@ interface AnalyticsViewProps {
   onSelectBook: (book: BookWithNominations) => void;
 }
 
-export const AnalyticsView: React.FC<AnalyticsViewProps> = ({ onSelectBook }) => {
-  const analytics = getAnalytics();
+export const AnalyticsView: React.FC<AnalyticsViewProps> = React.memo(({ onSelectBook }) => {
+  const analytics = useMemo(() => getAnalytics(), []);
 
   return (
     <div className="space-y-8 animate-fade-in">
@@ -204,4 +204,5 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({ onSelectBook }) =>
       </div>
     </div>
   );
-};
+});
+AnalyticsView.displayName = 'AnalyticsView';

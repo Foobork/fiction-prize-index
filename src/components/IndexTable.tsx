@@ -1,9 +1,12 @@
 'use client';
 
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { BookWithNominations, Prize, AwardStatus } from '@/types';
 import { Search, Trophy, Filter, LayoutGrid, List, Sparkles, X, ChevronRight, Image as ImageIcon, Tag } from 'lucide-react';
 import { BookCover } from './BookCover';
+
+const INITIAL_BATCH_SIZE = 60;
+const LOAD_MORE_STEP = 60;
 
 interface IndexTableProps {
   books: BookWithNominations[];
@@ -30,7 +33,7 @@ const POPULAR_GENRES = [
   'Classics',
 ];
 
-export const IndexTable: React.FC<IndexTableProps> = ({
+export const IndexTable: React.FC<IndexTableProps> = React.memo(({
   books,
   prizes,
   onSelectBook,
@@ -46,6 +49,8 @@ export const IndexTable: React.FC<IndexTableProps> = ({
   const [onlyMultipleWins, setOnlyMultipleWins] = useState(false);
   const [viewMode, setViewMode] = useState<'grid' | 'covers' | 'table'>('grid');
   const [sortBy, setSortBy] = useState<'year-desc' | 'year-asc' | 'title' | 'wins'>('year-desc');
+  const [visibleCount, setVisibleCount] = useState<number>(INITIAL_BATCH_SIZE);
+  const loadMoreRef = useRef<HTMLDivElement | null>(null);
 
   const search = propSearch !== undefined ? propSearch : internalSearch;
   const setSearch = propOnSearchChange || setInternalSearch;
@@ -125,6 +130,36 @@ export const IndexTable: React.FC<IndexTableProps> = ({
     setSelectedGenre('all');
     setOnlyMultipleWins(false);
   };
+
+  // Reset rendered batch size when filter/sort/view changes
+  useEffect(() => {
+    setVisibleCount(INITIAL_BATCH_SIZE);
+  }, [filteredBooks, viewMode]);
+
+  // Progressive infinite scroll: load next batch smoothly before user reaches the bottom
+  useEffect(() => {
+    const sentinel = loadMoreRef.current;
+    if (!sentinel || visibleCount >= filteredBooks.length) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setVisibleCount((prev) => Math.min(prev + LOAD_MORE_STEP, filteredBooks.length));
+        }
+      },
+      { rootMargin: '600px' }
+    );
+
+    observer.observe(sentinel);
+    return () => observer.disconnect();
+  }, [visibleCount, filteredBooks.length]);
+
+  const visibleBooks = useMemo(
+    () => filteredBooks.slice(0, visibleCount),
+    [filteredBooks, visibleCount]
+  );
+
+  const hasMore = visibleCount < filteredBooks.length;
 
   const hasActiveFilters = search || selectedPrize !== 'all' || selectedStatus !== 'all' || selectedGenre !== 'all' || onlyMultipleWins;
 
@@ -325,7 +360,7 @@ export const IndexTable: React.FC<IndexTableProps> = ({
       {/* Grid View */}
       {viewMode === 'grid' && (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {filteredBooks.map((book) => (
+          {visibleBooks.map((book) => (
             <div
               key={book.id}
               onClick={() => onSelectBook(book)}
@@ -421,7 +456,7 @@ export const IndexTable: React.FC<IndexTableProps> = ({
       {/* Cover Gallery View */}
       {viewMode === 'covers' && (
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-5">
-          {filteredBooks.map((book) => (
+          {visibleBooks.map((book) => (
             <div
               key={book.id}
               onClick={() => onSelectBook(book)}
@@ -479,7 +514,7 @@ export const IndexTable: React.FC<IndexTableProps> = ({
                 </tr>
               </thead>
               <tbody className="divide-y divide-parchment-200 dark:divide-ink-800">
-                {filteredBooks.map((book) => (
+                {visibleBooks.map((book) => (
                   <tr
                     key={book.id}
                     onClick={() => onSelectBook(book)}
@@ -553,6 +588,23 @@ export const IndexTable: React.FC<IndexTableProps> = ({
           </div>
         </div>
       )}
+
+      {/* Progressive Load More Sentinel & Control */}
+      {hasMore && (
+        <div ref={loadMoreRef} className="flex flex-col items-center justify-center py-6 space-y-2">
+          <p className="text-xs text-parchment-600 dark:text-ink-400">
+            Showing <strong>{visibleBooks.length}</strong> of <strong>{filteredBooks.length}</strong> matching titles
+          </p>
+          <button
+            type="button"
+            onClick={() => setVisibleCount((prev) => Math.min(prev + LOAD_MORE_STEP, filteredBooks.length))}
+            className="px-5 py-2 rounded-lg text-xs font-semibold bg-parchment-100 hover:bg-parchment-200 dark:bg-ink-800 dark:hover:bg-ink-700 text-parchment-900 dark:text-parchment-100 border border-parchment-300 dark:border-ink-700 transition-colors shadow-xs"
+          >
+            Load {Math.min(LOAD_MORE_STEP, filteredBooks.length - visibleBooks.length)} More Titles
+          </button>
+        </div>
+      )}
     </div>
   );
-};
+});
+IndexTable.displayName = 'IndexTable';

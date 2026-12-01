@@ -11,7 +11,7 @@ interface BookCoverProps {
   className?: string;
 }
 
-export const BookCover: React.FC<BookCoverProps> = ({
+export const BookCover: React.FC<BookCoverProps> = React.memo(({
   book,
   size = 'md',
   showHonorsBadge = false,
@@ -50,6 +50,7 @@ export const BookCover: React.FC<BookCoverProps> = ({
             src={coverUrl}
             alt={`Cover of ${book.title}`}
             loading="lazy"
+            decoding="async"
             onError={() => setImageError(true)}
             className="w-full h-full object-cover"
           />
@@ -111,4 +112,5 @@ export const BookCover: React.FC<BookCoverProps> = ({
       )}
     </div>
   );
-};
+});
+BookCover.displayName = 'BookCover';

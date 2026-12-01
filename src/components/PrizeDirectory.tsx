@@ -10,7 +10,7 @@ interface PrizeDirectoryProps {
   onSelectBook: (book: BookWithNominations) => void;
 }
 
-export const PrizeDirectory: React.FC<PrizeDirectoryProps> = ({
+export const PrizeDirectory: React.FC<PrizeDirectoryProps> = React.memo(({
   prizes,
   books,
   onSelectBook,
@@ -168,4 +168,5 @@ export const PrizeDirectory: React.FC<PrizeDirectoryProps> = ({
       </div>
     </div>
   );
-};
+});
+PrizeDirectory.displayName = 'PrizeDirectory';

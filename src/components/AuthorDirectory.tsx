@@ -1,8 +1,11 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { Author, BookWithNominations } from '@/types';
 import { Trophy, Award, BookOpen, ChevronRight, Globe, Star, Medal } from 'lucide-react';
+
+const INITIAL_AUTHORS = 48;
+const AUTHORS_STEP = 48;
 
 interface AuthorDirectoryProps {
   authors: Author[];
@@ -10,41 +13,88 @@ interface AuthorDirectoryProps {
   onSelectBook: (book: BookWithNominations) => void;
 }
 
-export const AuthorDirectory: React.FC<AuthorDirectoryProps> = ({
+export const AuthorDirectory: React.FC<AuthorDirectoryProps> = React.memo(({
   authors,
   books,
   onSelectBook,
 }) => {
   const [filterNationality, setFilterNationality] = useState<string>('all');
   const [onlyNobel, setOnlyNobel] = useState<boolean>(false);
+  const [visibleCount, setVisibleCount] = useState<number>(INITIAL_AUTHORS);
+  const loadMoreRef = useRef<HTMLDivElement | null>(null);
 
-  const nationalities = Array.from(
-    new Set(authors.map((a) => a.nationality).filter(Boolean))
-  ).sort();
+  const nationalities = useMemo(
+    () => Array.from(new Set(authors.map((a) => a.nationality).filter(Boolean))).sort(),
+    [authors]
+  );
 
-  // Map author -> books
-  const authorsWithBooks = authors.map((author) => {
-    const authorBooks = books.filter((b) => b.authorId === author.id);
-    const totalWins = authorBooks.reduce((sum, b) => sum + b.totalWins, 0);
-    const totalNoms = authorBooks.reduce((sum, b) => sum + b.totalNominations, 0);
-    return {
-      author,
-      books: authorBooks,
-      totalWins,
-      totalNoms,
-    };
-  }).filter((a) => {
-    if (onlyNobel && !a.author.nobelYear) return false;
-    if (filterNationality === 'all') return true;
-    return a.author.nationality === filterNationality;
-  }).sort((a, b) => {
-    // Sort Nobel winners first when filtering or by wins
-    if (a.author.nobelYear && !b.author.nobelYear) return -1;
-    if (!a.author.nobelYear && b.author.nobelYear) return 1;
-    return b.totalWins - a.totalWins || b.totalNoms - a.totalNoms || a.author.name.localeCompare(b.author.name);
-  });
+  const booksByAuthorId = useMemo(() => {
+    const map = new Map<string, BookWithNominations[]>();
+    for (const book of books) {
+      const list = map.get(book.authorId);
+      if (list) {
+        list.push(book);
+      } else {
+        map.set(book.authorId, [book]);
+      }
+    }
+    return map;
+  }, [books]);
 
-  const nobelCount = authors.filter((a) => a.nobelYear).length;
+  // Map author -> books in O(N + M)
+  const authorsWithBooks = useMemo(() => {
+    return authors
+      .map((author) => {
+        const authorBooks = booksByAuthorId.get(author.id) || [];
+        const totalWins = authorBooks.reduce((sum, b) => sum + b.totalWins, 0);
+        const totalNoms = authorBooks.reduce((sum, b) => sum + b.totalNominations, 0);
+        return {
+          author,
+          books: authorBooks,
+          totalWins,
+          totalNoms,
+        };
+      })
+      .filter((a) => {
+        if (onlyNobel && !a.author.nobelYear) return false;
+        if (filterNationality === 'all') return true;
+        return a.author.nationality === filterNationality;
+      })
+      .sort((a, b) => {
+        // Sort Nobel winners first when filtering or by wins
+        if (a.author.nobelYear && !b.author.nobelYear) return -1;
+        if (!a.author.nobelYear && b.author.nobelYear) return 1;
+        return b.totalWins - a.totalWins || b.totalNoms - a.totalNoms || a.author.name.localeCompare(b.author.name);
+      });
+  }, [authors, booksByAuthorId, onlyNobel, filterNationality]);
+
+  const nobelCount = useMemo(() => authors.filter((a) => a.nobelYear).length, [authors]);
+
+  useEffect(() => {
+    setVisibleCount(INITIAL_AUTHORS);
+  }, [authorsWithBooks]);
+
+  useEffect(() => {
+    const sentinel = loadMoreRef.current;
+    if (!sentinel || visibleCount >= authorsWithBooks.length) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setVisibleCount((prev) => Math.min(prev + AUTHORS_STEP, authorsWithBooks.length));
+        }
+      },
+      { rootMargin: '600px' }
+    );
+
+    observer.observe(sentinel);
+    return () => observer.disconnect();
+  }, [visibleCount, authorsWithBooks.length]);
+
+  const visibleAuthors = useMemo(
+    () => authorsWithBooks.slice(0, visibleCount),
+    [authorsWithBooks, visibleCount]
+  );
 
   return (
     <div className="space-y-8 animate-fade-in">
@@ -93,7 +143,7 @@ export const AuthorDirectory: React.FC<AuthorDirectoryProps> = ({
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-        {authorsWithBooks.map(({ author, books: authorBooks, totalWins, totalNoms }) => {
+        {visibleAuthors.map(({ author, books: authorBooks, totalWins, totalNoms }) => {
           const isMultipleWinner = totalWins > 1;
           const isNobel = Boolean(author.nobelYear);
 
@@ -200,6 +250,22 @@ export const AuthorDirectory: React.FC<AuthorDirectoryProps> = ({
           );
         })}
       </div>
+
+      {visibleCount < authorsWithBooks.length && (
+        <div ref={loadMoreRef} className="flex flex-col items-center justify-center py-6 space-y-2">
+          <p className="text-xs text-parchment-600 dark:text-ink-400">
+            Showing <strong>{visibleAuthors.length}</strong> of <strong>{authorsWithBooks.length}</strong> authors
+          </p>
+          <button
+            type="button"
+            onClick={() => setVisibleCount((prev) => Math.min(prev + AUTHORS_STEP, authorsWithBooks.length))}
+            className="px-5 py-2 rounded-lg text-xs font-semibold bg-parchment-100 hover:bg-parchment-200 dark:bg-ink-800 dark:hover:bg-ink-700 text-parchment-900 dark:text-parchment-100 border border-parchment-300 dark:border-ink-700 transition-colors shadow-xs"
+          >
+            Load More Authors
+          </button>
+        </div>
+      )}
     </div>
   );
-};
+});
+AuthorDirectory.displayName = 'AuthorDirectory';

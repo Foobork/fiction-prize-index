@@ -1,41 +1,80 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { BookWithNominations } from '@/types';
 import { Trophy, ArrowUpDown, Filter, Sparkles, BookOpen } from 'lucide-react';
+
+const INITIAL_SHELVES = 6;
+const SHELVES_STEP = 6;
 
 interface VirtualBookshelfProps {
   books: BookWithNominations[];
   onSelectBook: (book: BookWithNominations) => void;
 }
 
-export const VirtualBookshelf: React.FC<VirtualBookshelfProps> = ({
+export const VirtualBookshelf: React.FC<VirtualBookshelfProps> = React.memo(({
   books,
   onSelectBook,
 }) => {
   const [shelfSort, setShelfSort] = useState<'year' | 'pages' | 'wins' | 'title'>('year');
   const [selectedGenre, setSelectedGenre] = useState<string>('all');
+  const [visibleShelves, setVisibleShelves] = useState<number>(INITIAL_SHELVES);
+  const loadMoreRef = useRef<HTMLDivElement | null>(null);
 
-  const genres = Array.from(new Set(books.flatMap((b) => b.genres))).sort();
+  const genres = useMemo(
+    () => Array.from(new Set(books.flatMap((b) => b.genres))).sort(),
+    [books]
+  );
 
-  const filteredBooks = books.filter((b) => {
-    if (selectedGenre === 'all') return true;
-    return b.genres.includes(selectedGenre);
-  });
+  const sortedBooks = useMemo(() => {
+    const filtered = books.filter((b) => {
+      if (selectedGenre === 'all') return true;
+      return b.genres.includes(selectedGenre);
+    });
 
-  const sortedBooks = [...filteredBooks].sort((a, b) => {
-    if (shelfSort === 'year') return b.publicationYear - a.publicationYear;
-    if (shelfSort === 'pages') return (b.pageCount || 300) - (a.pageCount || 300);
-    if (shelfSort === 'wins') return b.totalWins - a.totalWins || b.totalNominations - a.totalNominations;
-    return a.title.localeCompare(b.title);
-  });
+    return [...filtered].sort((a, b) => {
+      if (shelfSort === 'year') return b.publicationYear - a.publicationYear;
+      if (shelfSort === 'pages') return (b.pageCount || 300) - (a.pageCount || 300);
+      if (shelfSort === 'wins') return b.totalWins - a.totalWins || b.totalNominations - a.totalNominations;
+      return a.title.localeCompare(b.title);
+    });
+  }, [books, selectedGenre, shelfSort]);
 
   // Split into rows (shelves) of ~10-12 books
-  const booksPerShelf = 12;
-  const shelves: BookWithNominations[][] = [];
-  for (let i = 0; i < sortedBooks.length; i += booksPerShelf) {
-    shelves.push(sortedBooks.slice(i, i + booksPerShelf));
-  }
+  const shelves = useMemo(() => {
+    const booksPerShelf = 12;
+    const rows: BookWithNominations[][] = [];
+    for (let i = 0; i < sortedBooks.length; i += booksPerShelf) {
+      rows.push(sortedBooks.slice(i, i + booksPerShelf));
+    }
+    return rows;
+  }, [sortedBooks]);
+
+  useEffect(() => {
+    setVisibleShelves(INITIAL_SHELVES);
+  }, [shelves]);
+
+  useEffect(() => {
+    const sentinel = loadMoreRef.current;
+    if (!sentinel || visibleShelves >= shelves.length) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setVisibleShelves((prev) => Math.min(prev + SHELVES_STEP, shelves.length));
+        }
+      },
+      { rootMargin: '600px' }
+    );
+
+    observer.observe(sentinel);
+    return () => observer.disconnect();
+  }, [visibleShelves, shelves.length]);
+
+  const displayedShelves = useMemo(
+    () => shelves.slice(0, visibleShelves),
+    [shelves, visibleShelves]
+  );
 
   return (
     <div className="space-y-8 animate-fade-in">
@@ -90,7 +129,7 @@ export const VirtualBookshelf: React.FC<VirtualBookshelfProps> = ({
 
       {/* Bookcase Container */}
       <div className="space-y-12">
-        {shelves.map((shelf, shelfIdx) => (
+        {displayedShelves.map((shelf, shelfIdx) => (
           <div key={shelfIdx} className="relative">
             {/* Books Row */}
             <div className="flex items-end justify-start space-x-1.5 sm:space-x-3 px-4 sm:px-8 overflow-x-auto pb-0 min-h-[320px]">
@@ -155,6 +194,22 @@ export const VirtualBookshelf: React.FC<VirtualBookshelfProps> = ({
           </div>
         ))}
       </div>
+
+      {visibleShelves < shelves.length && (
+        <div ref={loadMoreRef} className="flex flex-col items-center justify-center py-6 space-y-2">
+          <p className="text-xs text-parchment-600 dark:text-ink-400">
+            Showing <strong>{displayedShelves.length}</strong> of <strong>{shelves.length}</strong> shelves
+          </p>
+          <button
+            type="button"
+            onClick={() => setVisibleShelves((prev) => Math.min(prev + SHELVES_STEP, shelves.length))}
+            className="px-5 py-2 rounded-lg text-xs font-semibold bg-parchment-100 hover:bg-parchment-200 dark:bg-ink-800 dark:hover:bg-ink-700 text-parchment-900 dark:text-parchment-100 border border-parchment-300 dark:border-ink-700 transition-colors shadow-xs"
+          >
+            Load More Shelves
+          </button>
+        </div>
+      )}
     </div>
   );
-};
+});
+VirtualBookshelf.displayName = 'VirtualBookshelf';

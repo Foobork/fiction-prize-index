@@ -142,12 +142,13 @@ export default function Home() {
   );
 
   const handleCloseBook = useCallback(() => {
+    setSelectedBook(null);
+
     if (typeof window !== 'undefined' && window.history.state?.inAppBook) {
       window.history.back();
       return;
     }
 
-    setSelectedBook(null);
     if (typeof window !== 'undefined') {
       const nextUrl = buildNavigationUrl(activeTab, null, selectedGenre);
       window.history.replaceState({ tab: activeTab, bookId: null }, '', nextUrl);
@@ -185,15 +186,15 @@ export default function Home() {
     }
   }, []);
 
-  const handleUpdateStatus = (bookId: string, status: ReadingStatus) => {
+  const handleUpdateStatus = useCallback((bookId: string, status: ReadingStatus) => {
     const updated = saveBookStatus(bookId, status);
     setSavedBooks({ ...updated });
-  };
+  }, []);
 
-  const handleRemoveStatus = (bookId: string) => {
+  const handleRemoveStatus = useCallback((bookId: string) => {
     const updated = removeSavedBook(bookId);
     setSavedBooks({ ...updated });
-  };
+  }, []);
 
   const savedCount = Object.keys(savedBooks).length;
 
